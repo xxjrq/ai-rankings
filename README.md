@@ -1,10 +1,10 @@
 # AIme 榜单 · 开源与大模型排行榜（AIme Rankings）
 
-[![GitHub Pages 在线榜单](https://img.shields.io/badge/GitHub%20Pages%20在线榜单-AIme%20榜单-F59E0B?style=flat-square)](https://xxjrq.github.io/ai-rankings/) [![在线交互版](https://img.shields.io/badge/在线交互版-aimmme.com%2Frankings-2563EB?style=flat-square)](https://aimmme.com/rankings) [![榜单数量](https://img.shields.io/badge/核验榜单-21%20个-0F172A?style=flat-square)](https://aimmme.com/rankings) [![开源项目](https://img.shields.io/badge/上榜开源项目-134%20个-10B981?style=flat-square)](https://aimmme.com/projects) [![最近更新](https://img.shields.io/badge/最近更新-2026--11--27-6366F1?style=flat-square)](https://aimmme.com/rankings)
+[![GitHub Pages 在线榜单](https://img.shields.io/badge/GitHub%20Pages%20在线榜单-AIme%20榜单-F59E0B?style=flat-square)](https://xxjrq.github.io/ai-rankings/) [![在线交互版](https://img.shields.io/badge/在线交互版-aimmme.com%2Frankings-2563EB?style=flat-square)](https://aimmme.com/rankings) [![榜单数量](https://img.shields.io/badge/核验榜单-22%20个-0F172A?style=flat-square)](https://aimmme.com/rankings) [![开源项目](https://img.shields.io/badge/上榜开源项目-134%20个-10B981?style=flat-square)](https://aimmme.com/projects) [![最近更新](https://img.shields.io/badge/最近更新-2026--12--05-6366F1?style=flat-square)](https://aimmme.com/rankings)
 
 持续追踪 **GitHub 本周热门开源、Codex/Agent Skills 安装榜、全球综合大模型、国产大模型、AI 视频/图像大模型、编程 Agent 模型、OpenRouter API 调用量与全球 AI 公司实力榜**。
 
-- **GitHub Pages 交互榜单镜像站（免登录直开、含全部 21 榜 TOP 10 与真实 Logo）**：[https://xxjrq.github.io/ai-rankings/](https://xxjrq.github.io/ai-rankings/)
+- **GitHub Pages 交互榜单镜像站（免登录直开、含全部 22 榜 TOP 10 与真实 Logo）**：[https://xxjrq.github.io/ai-rankings/](https://xxjrq.github.io/ai-rankings/)
 - **AIme 官方主站交互中心（完整深度归档 + AI 图像/视频创作工作台）**：[https://aimmme.com/rankings](https://aimmme.com/rankings)
 - **上榜开源项目与 Skills 库**：[https://aimmme.com/projects](https://aimmme.com/projects)（本仓库完整索引：[OPEN_SOURCE_INDEX.md](OPEN_SOURCE_INDEX.md)）
 - **视频同源**：抖音「天丁」AI 榜单内容核验数据源
@@ -70,24 +70,24 @@ Artificial Analysis 综合智能指数追踪与往期升降对比
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm) · [Markdown 全表](rankings/global-llm.md)
 
-### 国产大模型综合实力排行榜（2026-11-24）
+### 国产大模型综合实力排行榜（2026-12-04）
 
 Kimi、DeepSeek、GLM、Qwen、MiniMax 等国产头部模型月度对局榜
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 对局得分率 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Kimi K3.1 Pro](https://suyoumo.github.io/llm-leaderboard/monthly/) | Moonshot | **90.2%** | 发布：2026-10-24 |
-| **#2** | — | [Qwen4-Max](https://suyoumo.github.io/llm-leaderboard/monthly/) | Qwen | **88.8%** | 发布：2026-11-11 |
-| **#3** | — | [Hy4](https://suyoumo.github.io/llm-leaderboard/monthly/) | Tencent | **85.6%** | 发布：2026-11-04 |
-| **#4** | — | [ERNIE 5.5 Flash Preview](https://suyoumo.github.io/llm-leaderboard/monthly/) | Baidu | **84.3%** | 发布：2026-11-11 |
-| **#5** | — | [DeepSeek-V4.1-Flash-1017](https://suyoumo.github.io/llm-leaderboard/monthly/) | DeepSeek | **83.1%** | 发布：2026-10-17 |
-| **#6** | — | [Qwen3.8-Max-0902](https://suyoumo.github.io/llm-leaderboard/monthly/) | Qwen | **80.3%** | 发布：2026-09-02 |
-| **#7** | — | [Ling-3.1-Flash-1019](https://suyoumo.github.io/llm-leaderboard/monthly/) | InclusionAI | **78.8%** | 发布：2026-10-19 |
-| **#8** | — | [MiMo-V2.6-Pro](https://suyoumo.github.io/llm-leaderboard/monthly/) | MiMo | **78.6%** | 发布：2026-09-22 |
-| **#9** | 🆕 NEW | [Atria Dawn](https://suyoumo.github.io/llm-leaderboard/monthly/) | SH_AI_Lab | **78.1%** | 发布：2026-10-19 |
-| **#10** | ↓1 | [Kimi K3](https://suyoumo.github.io/llm-leaderboard/monthly/) | Moonshot | **76.0%** | 发布：2026-07-17 |
+| **#1** | 🆕 NEW | [MiniMax-M4](https://suyoumo.github.io/llm-leaderboard/monthly/) | MiniMax | **89.8%** | 发布：2026-12-01 |
+| **#2** | ↓1 | [Kimi K3.1 Pro](https://suyoumo.github.io/llm-leaderboard/monthly/) | Moonshot | **89.8%** | 发布：2026-10-24 |
+| **#3** | ↓1 | [Qwen4-Max](https://suyoumo.github.io/llm-leaderboard/monthly/) | Qwen | **88.5%** | 发布：2026-11-11 |
+| **#4** | ↓1 | [Hy4](https://suyoumo.github.io/llm-leaderboard/monthly/) | Tencent | **84.1%** | 发布：2026-11-04 |
+| **#5** | — | [DeepSeek-V4.1-Flash-1017](https://suyoumo.github.io/llm-leaderboard/monthly/) | DeepSeek | **81.6%** | 发布：2026-10-17 |
+| **#6** | 🆕 NEW | [GLM-5.4](https://suyoumo.github.io/llm-leaderboard/monthly/) | Zhipu AI | **80.8%** | 发布：2026-12-01 |
+| **#7** | ↓1 | [Qwen3.8-Max-0902](https://suyoumo.github.io/llm-leaderboard/monthly/) | Qwen | **80.4%** | 发布：2026-09-02 |
+| **#8** | 🆕 NEW | [Step 5](https://suyoumo.github.io/llm-leaderboard/monthly/) | StepFun | **79.4%** | 发布：2026-11-20 |
+| **#9** | — | [Atria Dawn](https://suyoumo.github.io/llm-leaderboard/monthly/) | SH_AI_Lab | **78.1%** | 发布：2026-10-19 · 后训练 |
+| **#10** | ↓3 | [Ling-3.1-Flash-1019](https://suyoumo.github.io/llm-leaderboard/monthly/) | InclusionAI | **78.0%** | 发布：2026-10-19 |
 
-> 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/domestic-llm](https://aimmme.com/rankings/domestic-llm) · [Markdown 全表](rankings/domestic-llm.md)
+> 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[GitHub Pages 交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm) · [Markdown 全表](rankings/domestic-llm.md)
 
 ### AI 视频生成大模型排行榜（2026-10-07）
 
@@ -107,6 +107,25 @@ Kimi、DeepSeek、GLM、Qwen、MiniMax 等国产头部模型月度对局榜
 | **#10** | 🆕 NEW | [Agnes-Video-2.5](https://artificialanalysis.ai/text-to-video/arena) | Sapiens AI | **视频 Elo 1057** | Slug: 5518540d-d1bc-48cc-9ad3-8f20769c021e |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/video-models](https://aimmme.com/rankings/video-models) · [Markdown 全表](rankings/video-models.md)
+
+### AI 图生视频能力榜（2026-12-05）
+
+带声音的图生视频模型人工盲测 Elo TOP10
+
+| 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 带声音 Elo | 说明 |
+| :---: | --- | --- | --- | --- | --- |
+| **#1** | — | [MAGI-2](https://artificialanalysis.ai/video/leaderboard/image-to-video) | Sand.ai | **1163 Elo** | 95% 区间 1149–1177 · 6,262 次评测 |
+| **#2** | — | [Dreamina Seedance 2.5](https://artificialanalysis.ai/video/leaderboard/image-to-video) | ByteDance Seed | **1161 Elo** | 95% 区间 1148–1174 · 7,725 次评测 |
+| **#3** | — | [Utopai X](https://artificialanalysis.ai/video/leaderboard/image-to-video) | Utopai Studios | **1149 Elo** | 95% 区间 1136–1162 · 8,096 次评测 |
+| **#4** | — | [Boreal-H3](https://artificialanalysis.ai/video/leaderboard/image-to-video) | Creatify | **1142 Elo** | 95% 区间 1127–1157 · 3,966 次评测 |
+| **#5** | — | [Dreamina Seedance 2.0](https://artificialanalysis.ai/video/leaderboard/image-to-video) | ByteDance Seed | **1140 Elo** | 95% 区间 1127–1153 · 7,798 次评测 |
+| **#6** | — | [Kling 4.0](https://artificialanalysis.ai/video/leaderboard/image-to-video) | KlingAI | **1137 Elo** | 95% 区间 1122–1152 · 3,981 次评测 |
+| **#7** | — | [MiniMax H3 (768p)](https://artificialanalysis.ai/video/leaderboard/image-to-video) | MiniMax | **1135 Elo** | 95% 区间 1122–1148 · 7,687 次评测 |
+| **#8** | — | [Dreamina Seedance 2.5 Flash (720p)](https://artificialanalysis.ai/video/leaderboard/image-to-video) | ByteDance Seed | **1130 Elo** | 95% 区间 1115–1145 · 3,735 次评测 |
+| **#9** | 🆕 NEW | [HiDream-O1-Video-1.1](https://artificialanalysis.ai/video/leaderboard/image-to-video) | HiDream | **1128 Elo** | 95% 区间 1114–1142 · 5,639 次评测 |
+| **#10** | ↓1 | [SkyReels V4](https://artificialanalysis.ai/video/leaderboard/image-to-video) | Skywork AI | **1124 Elo** | 95% 区间 1111–1137 · 6,186 次评测 |
+
+> 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[GitHub Pages 交互版](https://xxjrq.github.io/ai-rankings/#board=image-to-video) · [Markdown 全表](rankings/image-to-video.md)
 
 ### AI 编程与 Agent 模型能力榜（2026-11-27）
 
@@ -148,15 +167,16 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
 ---
 
-## 二、全部 21 个榜单目录（五大板块）
+## 二、全部 22 个榜单目录（五大板块）
 
 ### 大模型与多模态
 
 全球综合智能、国产大模型、视频生成、文生图、开源模型、推理速度与性价比全维榜
 
 - [全球 AI 大模型综合智能排行榜](rankings/global-llm.md)（2026-11-27 · 7 期快照）— [在线交互版](https://aimmme.com/rankings/global-llm)
-- [国产大模型综合实力排行榜](rankings/domestic-llm.md)（2026-11-24 · 4 期快照）— [在线交互版](https://aimmme.com/rankings/domestic-llm)
+- [国产大模型综合实力排行榜](rankings/domestic-llm.md)（2026-12-04 · 5 期快照）— [在线交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm)
 - [AI 视频生成大模型排行榜](rankings/video-models.md)（2026-10-07 · 2 期快照）— [在线交互版](https://aimmme.com/rankings/video-models)
+- [AI 图生视频能力榜](rankings/image-to-video.md)（2026-12-05 · 2 期快照）— [在线交互版](https://xxjrq.github.io/ai-rankings/#board=image-to-video)
 - [AI 文生图大模型排行榜](rankings/image-models.md)（2026-10-07 · 2 期快照）— [在线交互版](https://aimmme.com/rankings/image-models)
 - [全球开源大模型智能排行榜](rankings/open-weight-llm.md)（2026-11-27 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/open-weight-llm)
 - [大模型推理输出速度排行榜](rankings/llm-speed.md)（2026-11-27 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/llm-speed)
@@ -178,7 +198,7 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 OpenRouter 真实 API 调用量、全球 AI 研发机构实力榜与国内 AI App 月活
 
 - [全球 AI 模型公司实力榜](rankings/ai-companies.md)（2026-11-27 · 2 期快照）— [在线交互版](https://aimmme.com/rankings/ai-companies)
-- [全球大模型 API 调用量周榜](rankings/llm-usage-openrouter.md)（2026-11-26 · 5 期快照）— [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter)
+- [全球大模型 API 调用量周榜](rankings/llm-usage-openrouter.md)（2026-12-04 · 6 期快照）— [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter)
 - [国内 AI 原生 App 月活榜 TOP10](rankings/ai-apps-china.md)（2026-07-14 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-apps-china)
 
 ### GitHub 开源热榜
