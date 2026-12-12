@@ -5,7 +5,7 @@
 - **所属领域**：调用量与 AI 公司
 - **最新期数**：2026-11-28 至 2026-12-04（UTC）（采集日期：2026-12-04）
 - **数据来源**：OpenRouter Rankings（https://openrouter.ai/rankings?view=week , https://openrouter.ai/docs/guides/features/rankings-methodology）
-- **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter)
+- **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/llm-usage-openrouter](https://aimmme.com/rankings/llm-usage-openrouter)
 
 ## 最新榜单（2026-12-04）
 
@@ -22,8 +22,8 @@
 | **#9** | 🆕 NEW | [Gemini 4 Neon](https://openrouter.ai/google/gemini-4-neon) | Google | **4.61 T** | 周环比 +158% |
 | **#10** | 🆕 NEW | [Nemotron 3 Ultra (free)](https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free) | Nvidia | **4.56 T** | 周环比 +7% |
 | **#11** | ↓1 | [GLM 5.3](https://openrouter.ai/z-ai/glm-5.3) | Z-ai | **4.11 T** | 周环比 -1% |
-| **#12** | — | [Muse Spark 1.3 Contributor](https://openrouter.ai/meta/muse-spark-1.3-contributor) | Meta | **3.38 T** | 周环比 -1% |
-| **#13** | ↑1 | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) | Anthropic | **3.30 T** | 周环比 +7% |
+| **#12** | 🆕 NEW | [Muse Spark 1.3 Contributor](https://openrouter.ai/meta/muse-spark-1.3-contributor) | Meta | **3.38 T** | 周环比 -1% |
+| **#13** | 🆕 NEW | [Claude Haiku 5.5](https://openrouter.ai/anthropic/claude-haiku-5.5) | Anthropic | **3.30 T** | 周环比 +7% |
 | **#14** | 🆕 NEW | [Claude Sonnet 5.5](https://openrouter.ai/anthropic/claude-sonnet-5.5) | Anthropic | **3.06 T** | 周环比 +18% |
 | **#15** | 🆕 NEW | [ERNIE-5.5-Flash-Preview (free)](https://openrouter.ai/baidu/ernie-5.5-flash-preview:free) | Baidu | **2.98 T** | 周环比 -5% |
 
@@ -33,12 +33,12 @@ Source: OpenRouter (openrouter.ai/rankings), as of 2026-12-04. Licensed under CC
 
 ## 历史期数归档
 
-- [2026-11-28 至 2026-12-04（UTC）](../archives/llm-usage-openrouter/2026-12-04.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter&date=2026-12-04)
-- [2026-11-26 周榜](../archives/llm-usage-openrouter/2026-11-26.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter&date=2026-11-26)
-- [2026-08-31 周榜](../archives/llm-usage-openrouter/2026-08-31.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter&date=2026-08-31)
-- [2026-08-24 周榜](../archives/llm-usage-openrouter/2026-08-24.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter&date=2026-08-24)
-- [2026-08-17 周榜](../archives/llm-usage-openrouter/2026-08-17.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter&date=2026-08-17)
-- [2026-08-10 周榜](../archives/llm-usage-openrouter/2026-08-10.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter&date=2026-08-10)
+- [2026-11-28 至 2026-12-04（UTC）](../archives/llm-usage-openrouter/2026-12-04.md) · [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter/2026-12-04)
+- [2026-11-26 周榜](../archives/llm-usage-openrouter/2026-11-26.md) · [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter/2026-11-26)
+- [2026-08-31 周榜](../archives/llm-usage-openrouter/2026-08-31.md) · [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter/2026-08-31)
+- [2026-08-24 周榜](../archives/llm-usage-openrouter/2026-08-24.md) · [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter/2026-08-24)
+- [2026-08-17 周榜](../archives/llm-usage-openrouter/2026-08-17.md) · [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter/2026-08-17)
+- [2026-08-10 周榜](../archives/llm-usage-openrouter/2026-08-10.md) · [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter/2026-08-10)
 
 ---
-📊 **查看更多维度筛选、模型对比与完整开源索引**：[访问 AIme 榜单中心](https://xxjrq.github.io/ai-rankings/#board=llm-usage-openrouter)
+📊 **查看更多维度筛选、模型对比与完整开源索引**：[访问 AIme 榜单中心](https://aimmme.com/rankings/llm-usage-openrouter)

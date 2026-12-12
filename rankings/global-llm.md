@@ -3,16 +3,16 @@
 > Artificial Analysis 综合智能指数追踪与往期升降对比
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-11-27 TOP15（采集日期：2026-11-27）
+- **最新期数**：2026-12-11 TOP15（采集日期：2026-12-11）
 - **数据来源**：Artificial Analysis（https://artificialanalysis.ai/leaderboards/models , https://artificialanalysis.ai/methodology/intelligence-benchmarking）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm)
 
-## 最新榜单（2026-11-27）
+## 最新榜单（2026-12-11）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 综合智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
 | **#1** | — | [Claude Fable 5.2](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | **65** | 配置：Max, Default Fallback |
-| **#2** | — | [GPT-6.2 Astra](https://artificialanalysis.ai/models/gpt-6-2-astra) | OpenAI | **62** | 配置：Max |
+| **#2** | 🆕 NEW | [GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra) | OpenAI | **64** | 配置：Max |
 | **#3** | — | [Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon) | Google | **62** | 配置：Xhigh |
 | **#4** | — | [Gemini 4 Carbon](https://artificialanalysis.ai/models/gemini-4-carbon) | Google | **60** | 配置：High |
 | **#5** | — | [Claude Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) | Anthropic | **59** | 配置：Max, Default Fallback |
@@ -22,10 +22,10 @@
 | **#9** | — | [GPT-6.1 Terra](https://artificialanalysis.ai/models/gpt-6-1-terra) | OpenAI | **51** | 配置：Max |
 | **#10** | — | [Gemini 4 Argon](https://artificialanalysis.ai/models/gemini-4-argon) | Google | **51** | 配置：High |
 | **#11** | — | [Muse Wonder Full](https://artificialanalysis.ai/models/muse-wonder-full) | Meta | **50** | 配置：Max |
-| **#12** | — | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | **47** | 上下文: 1M |
-| **#13** | — | [Muse Wonder](https://artificialanalysis.ai/models/muse-wonder) | Meta | **44** | 配置：Max |
-| **#14** | — | [Qwen4 Max](https://artificialanalysis.ai/models/qwen4-max) | Alibaba | **43** | 上下文: 984k |
-| **#15** | — | [Claude Haiku 5.5](https://artificialanalysis.ai/models/claude-haiku-5-5) | Anthropic | **37** | 配置：Max |
+| **#12** | 🆕 NEW | [MiniMax-M4](https://artificialanalysis.ai/models/minimax-m4) | MiniMax | **47** | 配置：Max |
+| **#13** | ↓1 | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | **47** | 上下文: 1M |
+| **#14** | ↓1 | [Muse Wonder](https://artificialanalysis.ai/models/muse-wonder) | Meta | **44** | 配置：Max |
+| **#15** | ↓1 | [Qwen4 Max](https://artificialanalysis.ai/models/qwen4-max) | Alibaba | **43** | 上下文: 984k |
 
 ### 统计口径
 
@@ -33,6 +33,7 @@
 
 ## 历史期数归档
 
+- [2026-12-11 TOP15](../archives/global-llm/2026-12-11.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-12-11)
 - [2026-11-27 TOP15](../archives/global-llm/2026-11-27.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-11-27)
 - [2026-11-19 TOP15](../archives/global-llm/2026-11-19.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-11-19)
 - [2026-11-02 TOP15](../archives/global-llm/2026-11-02.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-11-02)

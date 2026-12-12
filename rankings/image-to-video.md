@@ -5,7 +5,7 @@
 - **所属领域**：大模型与多模态
 - **最新期数**：2026-12-05 图生视频带声盲测 TOP10（采集日期：2026-12-05）
 - **数据来源**：Artificial Analysis Video Arena（https://artificialanalysis.ai/video/leaderboard/image-to-video）
-- **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://xxjrq.github.io/ai-rankings/#board=image-to-video](https://xxjrq.github.io/ai-rankings/#board=image-to-video)
+- **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/image-to-video](https://aimmme.com/rankings/image-to-video)
 
 ## 最新榜单（2026-12-05）
 
@@ -28,8 +28,8 @@ Artificial Analysis AA-Video-I2V v2.1，Overall / With Audio。引用同一输�
 
 ## 历史期数归档
 
-- [2026-12-05 图生视频带声盲测 TOP10](../archives/image-to-video/2026-12-05.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=image-to-video&date=2026-12-05)
-- [2026-11-28 图生视频带声盲测 TOP10](../archives/image-to-video/2026-11-28.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=image-to-video&date=2026-11-28)
+- [2026-12-05 图生视频带声盲测 TOP10](../archives/image-to-video/2026-12-05.md) · [在线交互版](https://aimmme.com/rankings/image-to-video/2026-12-05)
+- [2026-11-28 图生视频带声盲测 TOP10](../archives/image-to-video/2026-11-28.md) · [在线交互版](https://aimmme.com/rankings/image-to-video/2026-11-28)
 
 ---
-📊 **查看更多维度筛选、模型对比与完整开源索引**：[访问 AIme 榜单中心](https://xxjrq.github.io/ai-rankings/#board=image-to-video)
+📊 **查看更多维度筛选、模型对比与完整开源索引**：[访问 AIme 榜单中心](https://aimmme.com/rankings/image-to-video)

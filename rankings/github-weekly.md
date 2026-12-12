@@ -3,24 +3,24 @@
 > GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 - **所属领域**：GitHub 开源热榜
-- **最新期数**：2026-11-27 周榜（采集日期：2026-11-27）
+- **最新期数**：2026-12-11 周榜（采集日期：2026-12-11）
 - **数据来源**：GitHub Trending Weekly（https://github.com/trending?since=weekly）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly)
 
-## 最新榜单（2026-11-27）
+## 最新榜单（2026-12-11）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | ↑1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | backnotprop | **+1,631** | 批注 AI 的计划和代码，把反馈交回助手 |
-| **#2** | ↑4 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | google-labs-code | **+2,619** | 为 AI 助手提供 Google Stitch 设计技能 |
-| **#3** | ↓2 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | GoogleChrome | **+2,209** | 给 AI 编程工具补上最新 Web 开发规范 |
-| **#4** | 🆕 NEW | [n8n-io/nod](https://github.com/n8n-io/nod) | n8n-io | **+1,165** | Star n8n-io / nod Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. |
-| **#5** | — | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | alibaba | **+2,284** | 结合规则与 AI 审查代码改动 |
-| **#6** | 🆕 NEW | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | mvanhorn | **+5,090** | Star mvanhorn / last30days-skill AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
-| **#7** | ↑1 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | ChromeDevTools | **+1,175** | 让 AI 编程助手连接浏览器开发者工具 |
-| **#8** | ↓1 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | tradermonty | **+1,381** | 给 Claude Code 补充行情研究技能 |
-| **#9** | 🆕 NEW | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | ag-ui-protocol | **+1,269** | Star ag-ui-protocol / ag-ui AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
-| **#10** | ↓7 | [meta/astryx](https://github.com/meta/astryx) | meta | **+2,519** | 给 AI 做界面用的可定制设计系统 |
+| **#1** | 🆕 NEW | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitudedev | **+6,347** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| **#2** | 🆕 NEW | [jesdga95/basalt](https://github.com/jesdga95/basalt) | jesdga95 | **+2,859** | Sponsor Star jesdga95 / basalt Local inference engine optimized for NVIDIA Blackwell |
+| **#3** | 🆕 NEW | [thesysdev/openui](https://github.com/thesysdev/openui) | thesysdev | **+5,893** | Star thesysdev / openui The Open Standard for Generative UI |
+| **#4** | 🆕 NEW | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Niko1221 | **+9,398** | Sponsor Star Niko1221 / Strata Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| **#5** | 🆕 NEW | [andrewyng/openworker](https://github.com/andrewyng/openworker) | andrewyng | **+2,909** | andrewyng/openworker 开源项目 |
+| **#6** | 🆕 NEW | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | VoltAgent | **+6,790** | Sponsor Star VoltAgent / awesome-design-md A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. |
+| **#7** | 🆕 NEW | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | BitterSecurity | **+3,337** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| **#8** | 🆕 NEW | [jundot/omlx](https://github.com/jundot/omlx) | jundot | **+1,179** | Star jundot / omlx LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar |
+| **#9** | 🆕 NEW | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical | **+2,610** | Sponsor Star Infisical / infisical Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| **#10** | 🆕 NEW | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | langbot-app | **+1,916** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-11 周榜](../archives/github-weekly/2026-12-11.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-11)
 - [2026-11-27 周榜](../archives/github-weekly/2026-11-27.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-11-27)
 - [2026-11-19 周榜](../archives/github-weekly/2026-11-19.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-11-19)
 - [2026-11-02 周榜](../archives/github-weekly/2026-11-02.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-11-02)

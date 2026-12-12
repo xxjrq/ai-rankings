@@ -5,7 +5,7 @@
 - **所属领域**：大模型与多模态
 - **最新期数**：2026-12-04 月榜（采集日期：2026-12-04）
 - **数据来源**：Suyoumo 国产大模型月榜（https://suyoumo.github.io/llm-leaderboard/monthly/ , https://raw.githubusercontent.com/suyoumo/suyoumo.github.io/main/_data/llm_monthly_rankings.yml）
-- **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://xxjrq.github.io/ai-rankings/#board=domestic-llm](https://xxjrq.github.io/ai-rankings/#board=domestic-llm)
+- **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/domestic-llm](https://aimmme.com/rankings/domestic-llm)
 
 ## 最新榜单（2026-12-04）
 
@@ -68,11 +68,11 @@
 
 ## 历史期数归档
 
-- [2026-12-04 月榜](../archives/domestic-llm/2026-12-04.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm&date=2026-12-04)
-- [2026-11-24 月榜](../archives/domestic-llm/2026-11-24.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm&date=2026-11-24)
-- [2026-11-20 月榜](../archives/domestic-llm/2026-11-20.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm&date=2026-11-20)
-- [2026-10-25 月榜](../archives/domestic-llm/2026-10-25.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm&date=2026-10-25)
-- [2026-10-18 月榜](../archives/domestic-llm/2026-10-18.md) · [在线交互版](https://xxjrq.github.io/ai-rankings/#board=domestic-llm&date=2026-10-18)
+- [2026-12-04 月榜](../archives/domestic-llm/2026-12-04.md) · [在线交互版](https://aimmme.com/rankings/domestic-llm/2026-12-04)
+- [2026-11-24 月榜](../archives/domestic-llm/2026-11-24.md) · [在线交互版](https://aimmme.com/rankings/domestic-llm/2026-11-24)
+- [2026-11-20 月榜](../archives/domestic-llm/2026-11-20.md) · [在线交互版](https://aimmme.com/rankings/domestic-llm/2026-11-20)
+- [2026-10-25 月榜](../archives/domestic-llm/2026-10-25.md) · [在线交互版](https://aimmme.com/rankings/domestic-llm/2026-10-25)
+- [2026-10-18 月榜](../archives/domestic-llm/2026-10-18.md) · [在线交互版](https://aimmme.com/rankings/domestic-llm/2026-10-18)
 
 ---
-📊 **查看更多维度筛选、模型对比与完整开源索引**：[访问 AIme 榜单中心](https://xxjrq.github.io/ai-rankings/#board=domestic-llm)
+📊 **查看更多维度筛选、模型对比与完整开源索引**：[访问 AIme 榜单中心](https://aimmme.com/rankings/domestic-llm)
