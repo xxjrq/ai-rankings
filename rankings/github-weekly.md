@@ -3,24 +3,24 @@
 > GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 - **所属领域**：GitHub 开源热榜
-- **最新期数**：2026-12-16 周榜（采集日期：2026-12-16）
+- **最新期数**：2026-12-19 周榜（采集日期：2026-12-19）
 - **数据来源**：GitHub Trending Weekly（https://github.com/trending?since=weekly）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly)
 
-## 最新榜单（2026-12-16）
+## 最新榜单（2026-12-19）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | ↑1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | mksglu | **+5,826** | 精简 AI 编程工具输出，保留会话记忆 |
-| **#2** | ↑3 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | BitterSecurity | **+5,745** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
-| **#3** | ↓2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitudedev | **+7,804** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| **#4** | ↓1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | langbot-app | **+5,036** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| **#5** | ↑2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | koala73 | **+3,337** | Star koala73 / worldmonitor Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
-| **#6** | ↑4 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | PurpleDoubleD | **+3,996** | Sponsor Star PurpleDoubleD / locally-uncensored The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required. |
-| **#7** | ↓3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | RinDig | **+3,050** | Star RinDig / icm-architect Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
-| **#8** | — | [stablyai/orca](https://github.com/stablyai/orca) | stablyai | **+19,879** | Star stablyai / orca Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
-| **#9** | ↓3 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | jesdga95 | **+2,937** | Sponsor Star jesdga95 / basalt Local inference engine optimized for NVIDIA Blackwell |
-| **#10** | 🆕 NEW | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsightai | **+8,856** | Star hindsightai / hindsight Hindsight: Agent Memory That Learns |
+| **#1** | ↑1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | BitterSecurity | **+8,898** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| **#2** | 🆕 NEW | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | twobirdsfly | **+12,361** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| **#3** | ↓2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | mksglu | **+6,346** | 精简 AI 编程工具输出，保留会话记忆 |
+| **#4** | 🆕 NEW | [openai/plugins](https://github.com/openai/plugins) | openai | **+3,250** | Star openai / plugins OpenAI Plugins |
+| **#5** | ↓1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | langbot-app | **+3,197** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| **#6** | 🆕 NEW | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Ray-lea | **+11,510** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| **#7** | 🆕 NEW | [zed-industries/gpui](https://github.com/zed-industries/gpui) | zed-industries | **+2,593** | Sponsor Star zed-industries / gpui A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
+| **#8** | 🆕 NEW | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | shanraisshan | **+3,360** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
+| **#9** | 🆕 NEW | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | PathOfBuildingCommunity | **+293** | PathOfBuildingCommunity/PathOfBuilding-PoE2 开源项目 |
+| **#10** | ↓7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitudedev | **+4,978** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-19 周榜](../archives/github-weekly/2026-12-19.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-19)
 - [2026-12-16 周榜](../archives/github-weekly/2026-12-16.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-16)
 - [2026-12-15 周榜](../archives/github-weekly/2026-12-15.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-15)
 - [2026-12-14 周榜](../archives/github-weekly/2026-12-14.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-14)
