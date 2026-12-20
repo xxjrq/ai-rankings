@@ -3,24 +3,24 @@
 > GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 - **所属领域**：GitHub 开源热榜
-- **最新期数**：2026-12-19 周榜（采集日期：2026-12-19）
+- **最新期数**：2026-12-20 周榜（采集日期：2026-12-20）
 - **数据来源**：GitHub Trending Weekly（https://github.com/trending?since=weekly）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly)
 
-## 最新榜单（2026-12-19）
+## 最新榜单（2026-12-20）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | ↑1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | BitterSecurity | **+8,898** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
-| **#2** | 🆕 NEW | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | twobirdsfly | **+12,361** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
-| **#3** | ↓2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | mksglu | **+6,346** | 精简 AI 编程工具输出，保留会话记忆 |
-| **#4** | 🆕 NEW | [openai/plugins](https://github.com/openai/plugins) | openai | **+3,250** | Star openai / plugins OpenAI Plugins |
-| **#5** | ↓1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | langbot-app | **+3,197** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| **#6** | 🆕 NEW | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Ray-lea | **+11,510** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| **#7** | 🆕 NEW | [zed-industries/gpui](https://github.com/zed-industries/gpui) | zed-industries | **+2,593** | Sponsor Star zed-industries / gpui A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
-| **#8** | 🆕 NEW | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | shanraisshan | **+3,360** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
-| **#9** | 🆕 NEW | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | PathOfBuildingCommunity | **+293** | PathOfBuildingCommunity/PathOfBuilding-PoE2 开源项目 |
-| **#10** | ↓7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitudedev | **+4,978** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| **#1** | — | [BitterSecurity/Decepticon](https://aimmme.com/project/bittersecurity-decepticon) | BitterSecurity | **+9,188** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| **#2** | — | [twobirdsfly/Hentai-Park](https://aimmme.com/project/twobirdsfly-hentai-park) | twobirdsfly | **+11,441** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| **#3** | ↑1 | [openai/plugins](https://aimmme.com/project/openai-plugins) | openai | **+3,634** | Star openai / plugins OpenAI Plugins |
+| **#4** | ↓1 | [mksglu/context-mode](https://aimmme.com/project/mksglu-context-mode) | mksglu | **+5,515** | 精简 AI 编程工具输出，保留会话记忆 |
+| **#5** | ↑3 | [shanraisshan/claude-code-best-practice](https://aimmme.com/project/shanraisshan-claude-code-best-practice) | shanraisshan | **+4,166** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
+| **#6** | — | [Ray-lea/Argus](https://aimmme.com/project/ray-lea-argus) | Ray-lea | **+11,610** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| **#7** | ↓2 | [langbot-app/LangBot](https://aimmme.com/project/langbot-app-langbot) | langbot-app | **+2,531** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| **#8** | ↑2 | [magnitudedev/magnitude](https://aimmme.com/project/magnitudedev-magnitude) | magnitudedev | **+4,755** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| **#9** | 🆕 NEW | [NousResearch/hermes-agent](https://aimmme.com/project/nousresearch-hermes-agent) | NousResearch | **+3,944** | Star NousResearch / hermes-agent The agent that grows with you |
+| **#10** | 🆕 NEW | [shiyu-coder/Kronos](https://aimmme.com/project/shiyu-coder-kronos) | shiyu-coder | **+1,443** | Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-20 周榜](../archives/github-weekly/2026-12-20.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-20)
 - [2026-12-19 周榜](../archives/github-weekly/2026-12-19.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-19)
 - [2026-12-16 周榜](../archives/github-weekly/2026-12-16.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-16)
 - [2026-12-15 周榜](../archives/github-weekly/2026-12-15.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-15)

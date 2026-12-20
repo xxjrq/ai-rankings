@@ -3,11 +3,11 @@
 > 全球编程语言市场占有率与流行度趋势
 
 - **所属领域**：开发者技术趋势
-- **最新期数**：2026年12月榜（采集日期：2026-12-27）
+- **最新期数**：2026年12月榜（采集日期：2026-12-20）
 - **数据来源**：TIOBE Index（https://www.tiobe.com/tiobe-index/ , https://www.tiobe.com/tiobe-index/programminglanguages_definition）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/tiobe-languages](https://aimmme.com/rankings/tiobe-languages)
 
-## 最新榜单（2026-12-27）
+## 最新榜单（2026-12-20）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | TIOBE 占比 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@
 
 ## 历史期数归档
 
-- [2026年12月榜](../archives/tiobe-languages/2026-12-27.md) · [在线交互版](https://aimmme.com/rankings/tiobe-languages/2026-12-27)
+- [2026年12月榜](../archives/tiobe-languages/2026-12-20.md) · [在线交互版](https://aimmme.com/rankings/tiobe-languages/2026-12-20)
 - [2026年11月榜](../archives/tiobe-languages/2026-11-27.md) · [在线交互版](https://aimmme.com/rankings/tiobe-languages/2026-11-27)
 - [2026年10月榜](../archives/tiobe-languages/2026-10-31.md) · [在线交互版](https://aimmme.com/rankings/tiobe-languages/2026-10-31)
 

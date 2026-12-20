@@ -1,6 +1,6 @@
 # AIme 榜单 · 开源与大模型排行榜（AIme Rankings）
 
-[![GitHub Pages 在线榜单](https://img.shields.io/badge/GitHub%20Pages%20在线榜单-AIme%20榜单-F59E0B?style=flat-square)](https://xxjrq.github.io/ai-rankings/) [![在线交互版](https://img.shields.io/badge/在线交互版-aimmme.com%2Frankings-2563EB?style=flat-square)](https://aimmme.com/rankings) [![榜单数量](https://img.shields.io/badge/核验榜单-22%20个-0F172A?style=flat-square)](https://aimmme.com/rankings) [![开源项目](https://img.shields.io/badge/上榜开源项目-165%20个-10B981?style=flat-square)](https://aimmme.com/projects) [![最近更新](https://img.shields.io/badge/最近更新-2026--12--27-6366F1?style=flat-square)](https://aimmme.com/rankings)
+[![GitHub Pages 在线榜单](https://img.shields.io/badge/GitHub%20Pages%20在线榜单-AIme%20榜单-F59E0B?style=flat-square)](https://xxjrq.github.io/ai-rankings/) [![在线交互版](https://img.shields.io/badge/在线交互版-aimmme.com%2Frankings-2563EB?style=flat-square)](https://aimmme.com/rankings) [![榜单数量](https://img.shields.io/badge/核验榜单-22%20个-0F172A?style=flat-square)](https://aimmme.com/rankings) [![开源项目](https://img.shields.io/badge/上榜开源项目-167%20个-10B981?style=flat-square)](https://aimmme.com/projects) [![最近更新](https://img.shields.io/badge/最近更新-2026--12--20-6366F1?style=flat-square)](https://aimmme.com/rankings)
 
 持续追踪 **GitHub 本周热门开源、Codex/Agent Skills 安装榜、全球综合大模型、国产大模型、AI 视频/图像大模型、编程 Agent 模型、OpenRouter API 调用量与全球 AI 公司实力榜**。
 
@@ -15,60 +15,60 @@
 
 ## 一、核心爆款榜单速览（TOP 10）
 
-### GitHub 本周热门开源项目 TOP10（2026-12-19）
+### GitHub 本周热门开源项目 TOP10（2026-12-20）
 
 GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | ↑1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | BitterSecurity | **+8,898** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
-| **#2** | 🆕 NEW | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | twobirdsfly | **+12,361** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
-| **#3** | ↓2 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | mksglu | **+6,346** | 精简 AI 编程工具输出，保留会话记忆 |
-| **#4** | 🆕 NEW | [openai/plugins](https://github.com/openai/plugins) | openai | **+3,250** | Star openai / plugins OpenAI Plugins |
-| **#5** | ↓1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | langbot-app | **+3,197** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| **#6** | 🆕 NEW | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Ray-lea | **+11,510** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| **#7** | 🆕 NEW | [zed-industries/gpui](https://github.com/zed-industries/gpui) | zed-industries | **+2,593** | Sponsor Star zed-industries / gpui A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀 |
-| **#8** | 🆕 NEW | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | shanraisshan | **+3,360** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
-| **#9** | 🆕 NEW | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | PathOfBuildingCommunity | **+293** | PathOfBuildingCommunity/PathOfBuilding-PoE2 开源项目 |
-| **#10** | ↓7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitudedev | **+4,978** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| **#1** | — | [BitterSecurity/Decepticon](https://aimmme.com/project/bittersecurity-decepticon) | BitterSecurity | **+9,188** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| **#2** | — | [twobirdsfly/Hentai-Park](https://aimmme.com/project/twobirdsfly-hentai-park) | twobirdsfly | **+11,441** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| **#3** | ↑1 | [openai/plugins](https://aimmme.com/project/openai-plugins) | openai | **+3,634** | Star openai / plugins OpenAI Plugins |
+| **#4** | ↓1 | [mksglu/context-mode](https://aimmme.com/project/mksglu-context-mode) | mksglu | **+5,515** | 精简 AI 编程工具输出，保留会话记忆 |
+| **#5** | ↑3 | [shanraisshan/claude-code-best-practice](https://aimmme.com/project/shanraisshan-claude-code-best-practice) | shanraisshan | **+4,166** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
+| **#6** | — | [Ray-lea/Argus](https://aimmme.com/project/ray-lea-argus) | Ray-lea | **+11,610** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| **#7** | ↓2 | [langbot-app/LangBot](https://aimmme.com/project/langbot-app-langbot) | langbot-app | **+2,531** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
+| **#8** | ↑2 | [magnitudedev/magnitude](https://aimmme.com/project/magnitudedev-magnitude) | magnitudedev | **+4,755** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| **#9** | 🆕 NEW | [NousResearch/hermes-agent](https://aimmme.com/project/nousresearch-hermes-agent) | NousResearch | **+3,944** | Star NousResearch / hermes-agent The agent that grows with you |
+| **#10** | 🆕 NEW | [shiyu-coder/Kronos](https://aimmme.com/project/shiyu-coder-kronos) | shiyu-coder | **+1,443** | Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly) · [Markdown 全表](rankings/github-weekly.md)
 
-### Codex / Agent Skill 周安装榜（2026-12-14）
+### Codex / Agent Skill 周安装榜（2026-12-20）
 
 skills.sh 生态开发者每周真实安装量 TOP10，附一键安装命令
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 周安装量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [ai-video-generation](https://skills.sh/beltsh/superpowers/ai-video-generation) | beltsh/superpowers | **201,073** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 761,365 次。 |
-| **#2** | ↑8 | [ai-image-generation](https://skills.sh/beltsh/superpowers/ai-image-generation) | beltsh/superpowers | **200,971** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 761,006 次。 |
-| **#3** | — | [ai-avatar-video](https://skills.sh/beltsh/superpowers/ai-avatar-video) | beltsh/superpowers | **200,959** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 760,975 次。 |
-| **#4** | — | [twitter-automation](https://skills.sh/beltsh/superpowers/twitter-automation) | beltsh/superpowers | **200,959** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 760,964 次。 |
-| **#5** | — | [design-mobile-apps](https://skills.sh/designed-by-ai/skills/design-mobile-apps) | designed-by-ai/skills | **141,933** | 来自 designed-by-ai/skills 的 Agent Skill，累计安装 2,000,502 次。 |
-| **#6** | ↑1 | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | vercel-labs/agent-browser | **135,875** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,027,955 次。 |
-| **#7** | ↑1 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | vercel-labs/skills | **97,404** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,801,192 次。 |
-| **#8** | 🆕 NEW | [hyperframes](https://skills.sh/heygen-com/hyperframes/hyperframes) | heygen-com/hyperframes | **82,751** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,902,460 次。 |
-| **#9** | 🆕 NEW | [media-use](https://skills.sh/heygen-com/hyperframes/media-use) | heygen-com/hyperframes | **79,562** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,803,486 次。 |
-| **#10** | 🆕 NEW | [hyperframes-cli](https://skills.sh/heygen-com/hyperframes/hyperframes-cli) | heygen-com/hyperframes | **79,514** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,928,846 次。 |
+| **#1** | — | [ai-video-generation](https://aimmme.com/project/skill-ai-video-generation) | beltsh/superpowers | **201,073** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 918,331 次。 |
+| **#2** | — | [ai-image-generation](https://aimmme.com/project/skill-ai-image-generation) | beltsh/superpowers | **200,971** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 917,887 次。 |
+| **#3** | — | [ai-avatar-video](https://aimmme.com/project/skill-ai-avatar-video) | beltsh/superpowers | **200,959** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 917,854 次。 |
+| **#4** | — | [twitter-automation](https://aimmme.com/project/skill-twitter-automation) | beltsh/superpowers | **200,959** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 917,841 次。 |
+| **#5** | — | [design-mobile-apps](https://aimmme.com/project/skill-design-mobile-apps) | designed-by-ai/skills | **141,933** | 来自 designed-by-ai/skills 的 Agent Skill，累计安装 2,117,312 次。 |
+| **#6** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **135,875** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,155,551 次。 |
+| **#7** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **97,404** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,879,311 次。 |
+| **#8** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **82,751** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,966,784 次。 |
+| **#9** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **79,562** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,864,599 次。 |
+| **#10** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **79,514** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,991,241 次。 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/codex-skills-weekly](https://aimmme.com/rankings/codex-skills-weekly) · [Markdown 全表](rankings/codex-skills-weekly.md)
 
-### 全球 AI 大模型综合智能排行榜（2026-12-19）
+### 全球 AI 大模型综合智能排行榜（2026-12-20）
 
 Artificial Analysis 综合智能指数追踪与往期升降对比
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 综合智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Claude Fable 5.2](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | **62** | 配置：Max, Default Fallback |
-| **#2** | — | [GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra) | OpenAI | **61** | 配置：Max |
-| **#3** | — | [Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon) | Google | **59** | 配置：Xhigh |
-| **#4** | ↑1 | [Claude Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) | Anthropic | **55** | 配置：Max, Default Fallback |
-| **#5** | ↓1 | [Gemini 4 Carbon](https://artificialanalysis.ai/models/gemini-4-carbon) | Google | **55** | 配置：High |
-| **#6** | 🆕 NEW | [Gemini Helium](https://artificialanalysis.ai/models/gemini-helium) | Google | **55** | 配置：Xhigh |
-| **#7** | ↓1 | [GPT-6.2 Sol](https://artificialanalysis.ai/models/gpt-6-2-sol) | OpenAI | **54** | 配置：Max |
-| **#8** | ↓1 | [Claude Sonnet 5.5](https://artificialanalysis.ai/models/claude-sonnet-5-5) | Anthropic | **52** | 配置：Max, Default Fallback |
-| **#9** | ↓1 | [Gemini 4 Hydrogen](https://artificialanalysis.ai/models/gemini-4-hydrogen) | Google | **50** | 配置：Xhigh |
-| **#10** | ↓1 | [GPT-6.1 Terra](https://artificialanalysis.ai/models/gpt-6-1-terra) | OpenAI | **47** | 配置：Max |
+| **#1** | — | [Claude Fable 5.2](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | **62** | 108 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
+| **#2** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **61** | 54 tok/s · 编程 66% · $8/$40 per 1M · 1M 上下文 |
+| **#3** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **59** | 126 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#4** | — | [Claude Opus 5.5](https://aimmme.com/models/claude-opus-5-5) | Anthropic | **55** | 116 tok/s · 编程 59% · $4/$20 per 1M · 1M 上下文 |
+| **#5** | — | [Gemini 4 Carbon](https://artificialanalysis.ai/models/gemini-4-carbon) | Google | **55** | 87 tok/s · 编程 66% · $4/$20 per 1M · 1M 上下文 |
+| **#6** | — | [Gemini Helium](https://artificialanalysis.ai/models/gemini-helium) | Google | **55** | 247 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#7** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **54** | 64 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
+| **#8** | — | [Claude Sonnet 5.5](https://aimmme.com/models/claude-sonnet-5-5) | Anthropic | **52** | 149 tok/s · 编程 65% · $2/$10 per 1M · 1M 上下文 |
+| **#9** | — | [Gemini 4 Hydrogen](https://artificialanalysis.ai/models/gemini-4-hydrogen) | Google | **50** | 198 tok/s · 编程 55% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#10** | — | [GPT-6.1 Terra](https://artificialanalysis.ai/models/gpt-6-1-terra) | OpenAI | **47** | 53 tok/s · 编程 57% · $1/$5 per 1M · 1M 上下文 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm) · [Markdown 全表](rankings/global-llm.md)
 
@@ -91,41 +91,41 @@ Kimi、DeepSeek、GLM、Qwen、MiniMax 等国产头部模型月度对局榜
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/domestic-llm](https://aimmme.com/rankings/domestic-llm) · [Markdown 全表](rankings/domestic-llm.md)
 
-### AI 视频生成大模型排行榜（2026-10-07）
+### AI 视频生成大模型排行榜（2026-12-20）
 
 全球文生视频 / 图生视频模型盲测 Elo 竞技场榜单
 
-| 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 视频 Elo | 说明 |
+| 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Elo 盲测分 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | ↑1 | [Wan 3.0](https://artificialanalysis.ai/text-to-video/arena) | Alibaba | **视频 Elo 1156** | Slug: /video/model-families/wan |
-| **#2** | 🆕 NEW | [Utopai X](https://artificialanalysis.ai/text-to-video/arena) | Utopai Studios | **视频 Elo 1149** | Slug: 48635dd3-c2f3-400e-b739-49a29c61c0ad |
-| **#3** | 🆕 NEW | [Dreamina Seedance 2.5](https://artificialanalysis.ai/text-to-video/arena) | ByteDance Seed | **视频 Elo 1143** | Slug: 57913d03-a959-4752-8027-8991612448ed |
-| **#4** | 🆕 NEW | [MiniMax H3 (768p)](https://artificialanalysis.ai/text-to-video/arena) | MiniMax | **视频 Elo 1137** | Slug: /video/model-families/minimax-hailuo |
-| **#5** | ↓2 | [MiniMax H3 Max](https://artificialanalysis.ai/text-to-video/arena) | Fal | **视频 Elo 1130** | Slug: 75aebebb-6692-4bca-8c59-54336e4da6a3 |
-| **#6** | 🆕 NEW | [FLUX 3](https://artificialanalysis.ai/text-to-video/arena) | Black Forest Labs | **视频 Elo 1128** | Slug: b0e23926-7240-4277-8480-b3f12c12251b |
-| **#7** | 🆕 NEW | [Dreamina Seedance 2.0](https://artificialanalysis.ai/text-to-video/arena) | ByteDance Seed | **视频 Elo 1116** | Slug: b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0 |
-| **#8** | 🆕 NEW | [Gemini Omni Flash 1.1](https://artificialanalysis.ai/text-to-video/arena) | Google | **视频 Elo 1113** | Slug: 91ad83d7-be21-4595-952a-2eefee3360e5 |
-| **#9** | ↑2 | [SkyReels V4](https://artificialanalysis.ai/text-to-video/arena) | Skywork AI | **视频 Elo 1074** | Slug: 50ed6856-5052-431d-8994-584b2e02f023 |
-| **#10** | 🆕 NEW | [Agnes-Video-2.5](https://artificialanalysis.ai/text-to-video/arena) | Sapiens AI | **视频 Elo 1057** | Slug: 5518540d-d1bc-48cc-9ad3-8f20769c021e |
+| **#1** | 🆕 NEW | [Muse Video 2 (720p)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Meta | **1260** | 发布 2026-12-16 · 6,090 次盲测 · $4.80/分钟 |
+| **#2** | 🆕 NEW | [PixVerse V7](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **1209** | 发布 2026-12-15 · 5,755 次盲测 · $8.45/分钟 |
+| **#3** | 🆕 NEW | [HappyWan](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba | **1197** | 发布 2026-12-07 · 4,154 次盲测 · $12.00/分钟 |
+| **#4** | 🆕 NEW | [Agnes Video 3.0 Preview](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sapiens AI | **1174** | 发布 2026-12-08 · 7,273 次盲测 · $4.80/分钟 |
+| **#5** | ↓3 | [Utopai X](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Utopai Studios | **1171** | 发布 2026-09-30 · 10,173 次盲测 |
+| **#6** | ↓5 | [Wan 3.0](https://artificialanalysis.ai/video/model-families/wan) | Alibaba | **1169** | 发布 2026-08-19 · 10,785 次盲测 · $12.00/分钟 |
+| **#7** | ↓3 | [MiniMax H3 (768p)](https://artificialanalysis.ai/video/model-families/minimax-hailuo) | MiniMax | **1161** | 发布 2026-07-30 · 10,907 次盲测 · $4.80/分钟 · 开放权重 |
+| **#8** | 🆕 NEW | [Hyperflow H3](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Video Rebirth | **1156** | 发布 2026-09-17 · 7,531 次盲测 · $9.00/分钟 · 开放权重 |
+| **#9** | ↓6 | [Dreamina Seedance 2.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1151** | 发布 2026-07-31 · 10,831 次盲测 · $34.12/分钟 |
+| **#10** | 🆕 NEW | [FLUX 3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1149** | 发布 2026-10-19 · 7,233 次盲测 · $8.70/分钟 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/video-models](https://aimmme.com/rankings/video-models) · [Markdown 全表](rankings/video-models.md)
 
-### AI 编程与 Agent 模型能力榜（2026-12-19）
+### AI 编程与 Agent 模型能力榜（2026-12-20）
 
 Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
-| 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Terminal-Bench 4.0 | 说明 |
+| 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Terminal-Bench | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Kimi K3.1 Pro](https://artificialanalysis.ai/models/kimi-k3-1-pro) | Kimi | **67.2%** | 评测配置：Kimi K3.1 Pro |
-| **#2** | — | [Gemini 4 Carbon](https://artificialanalysis.ai/models/gemini-4-carbon) | Google | **65.2%** | 评测配置：Gemini 4 Carbon (High) |
-| **#3** | — | [Gemini 4 Neon](https://artificialanalysis.ai/models/gemini-4-neon) | Google | **63.6%** | 评测配置：Gemini 4 Neon (Xhigh) |
-| **#4** | — | [Claude Sonnet 5.5](https://artificialanalysis.ai/models/claude-sonnet-5-5) | Anthropic | **63.6%** | 评测配置：Claude Sonnet 5.5 (Max, Default Fallback) |
-| **#5** | — | [Claude Fable 5.2](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | **61.6%** | 评测配置：Claude Fable 5.2 (Xhigh, Default Fallback) |
-| **#6** | — | [GPT-6.2 Sol](https://artificialanalysis.ai/models/gpt-6-2-sol) | OpenAI | **60.1%** | 评测配置：GPT-6.2 Sol (Max) |
-| **#7** | — | [Claude Opus 5.5](https://artificialanalysis.ai/models/claude-opus-5-5) | Anthropic | **59.6%** | 评测配置：Claude Opus 5.5 (Max, Default Fallback) |
-| **#8** | ↑1 | [Muse Wonder Full](https://artificialanalysis.ai/models/muse-wonder-full) | Meta | **57.1%** | 评测配置：Muse Wonder Full (Max) |
-| **#9** | ↓1 | [Gemini 4 Argon](https://artificialanalysis.ai/models/gemini-4-argon) | Google | **57.1%** | 评测配置：Gemini 4 Argon (High) |
-| **#10** | — | [GPT-6.1 Terra](https://artificialanalysis.ai/models/gpt-6-1-terra) | OpenAI | **55.6%** | 评测配置：GPT-6.1 Terra (Max) |
+| **#1** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Kimi | **67.2%** | 35 tok/s · 编程 68% · $2/$10 per 1M · 1M 上下文 |
+| **#2** | 🆕 NEW | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **66.7%** | 55 tok/s · 编程 67% · $8/$40 per 1M · 1M 上下文 |
+| **#3** | ↓1 | [Gemini 4 Carbon](https://artificialanalysis.ai/models/gemini-4-carbon) | Google | **65.2%** | 87 tok/s · 编程 66% · $4/$20 per 1M · 1M 上下文 |
+| **#4** | ↓1 | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 126 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#5** | ↓1 | [Claude Sonnet 5.5](https://aimmme.com/models/claude-sonnet-5-5) | Anthropic | **63.6%** | 149 tok/s · 编程 65% · $2/$10 per 1M · 1M 上下文 |
+| **#6** | ↓1 | [Claude Fable 5.2](https://artificialanalysis.ai/models/claude-fable-5-2) | Anthropic | **61.6%** | 109 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
+| **#7** | 🆕 NEW | [Gemini Helium](https://artificialanalysis.ai/models/gemini-helium) | Google | **61.6%** | 247 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#8** | ↓2 | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **60.1%** | 64 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
+| **#9** | ↓2 | [Claude Opus 5.5](https://aimmme.com/models/claude-opus-5-5) | Anthropic | **59.6%** | 116 tok/s · 编程 59% · $4/$20 per 1M · 1M 上下文 |
+| **#10** | ↓2 | [Muse Wonder Full](https://artificialanalysis.ai/models/muse-wonder-full) | Meta | **57.1%** | 编程 56% · 1M 上下文 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/coding-agent-models](https://aimmme.com/rankings/coding-agent-models) · [Markdown 全表](rankings/coding-agent-models.md)
 
@@ -156,22 +156,22 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
 全球综合智能、国产大模型、视频生成、文生图、开源模型、推理速度与性价比全维榜
 
-- [全球 AI 大模型综合智能排行榜](rankings/global-llm.md)（2026-12-19 · 9 期快照）— [在线交互版](https://aimmme.com/rankings/global-llm)
+- [全球 AI 大模型综合智能排行榜](rankings/global-llm.md)（2026-12-20 · 10 期快照）— [在线交互版](https://aimmme.com/rankings/global-llm)
 - [国产大模型综合实力排行榜](rankings/domestic-llm.md)（2026-12-04 · 5 期快照）— [在线交互版](https://aimmme.com/rankings/domestic-llm)
-- [AI 视频生成大模型排行榜](rankings/video-models.md)（2026-10-07 · 2 期快照）— [在线交互版](https://aimmme.com/rankings/video-models)
-- [AI 图生视频能力榜](rankings/image-to-video.md)（2026-12-05 · 2 期快照）— [在线交互版](https://aimmme.com/rankings/image-to-video)
-- [AI 文生图大模型排行榜](rankings/image-models.md)（2026-10-07 · 2 期快照）— [在线交互版](https://aimmme.com/rankings/image-models)
-- [全球开源大模型智能排行榜](rankings/open-weight-llm.md)（2026-12-19 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/open-weight-llm)
-- [大模型推理输出速度排行榜](rankings/llm-speed.md)（2026-12-19 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/llm-speed)
-- [大模型综合性价比排行榜](rankings/llm-value.md)（2026-12-19 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/llm-value)
+- [AI 视频生成大模型排行榜](rankings/video-models.md)（2026-12-20 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/video-models)
+- [AI 图生视频能力榜](rankings/image-to-video.md)（2026-12-20 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/image-to-video)
+- [AI 文生图大模型排行榜](rankings/image-models.md)（2026-12-20 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/image-models)
+- [全球开源大模型智能排行榜](rankings/open-weight-llm.md)（2026-12-20 · 7 期快照）— [在线交互版](https://aimmme.com/rankings/open-weight-llm)
+- [大模型推理输出速度排行榜](rankings/llm-speed.md)（2026-12-20 · 7 期快照）— [在线交互版](https://aimmme.com/rankings/llm-speed)
+- [大模型综合性价比排行榜](rankings/llm-value.md)（2026-12-20 · 7 期快照）— [在线交互版](https://aimmme.com/rankings/llm-value)
 
 ### 编程与 Agent 生态
 
 编程代理基准、Codex/Claude Skills 安装榜、Agent 框架与联网搜索开源工具
 
-- [AI 编程与 Agent 模型能力榜](rankings/coding-agent-models.md)（2026-12-19 · 5 期快照）— [在线交互版](https://aimmme.com/rankings/coding-agent-models)
-- [Codex / Agent Skill 周安装榜](rankings/codex-skills-weekly.md)（2026-12-14 · 5 期快照）— [在线交互版](https://aimmme.com/rankings/codex-skills-weekly)
-- [Agent Skill 累计下载总榜 TOP10](rankings/skills-all-time.md)（2026-12-19 · 12 期快照）— [在线交互版](https://aimmme.com/rankings/skills-all-time)
+- [AI 编程与 Agent 模型能力榜](rankings/coding-agent-models.md)（2026-12-20 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/coding-agent-models)
+- [Codex / Agent Skill 周安装榜](rankings/codex-skills-weekly.md)（2026-12-20 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/codex-skills-weekly)
+- [Agent Skill 累计下载总榜 TOP10](rankings/skills-all-time.md)（2026-12-20 · 13 期快照）— [在线交互版](https://aimmme.com/rankings/skills-all-time)
 - [AI Agent 开发框架使用率榜](rankings/ai-agent-frameworks.md)（2026-09-13 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-agent-frameworks)
 - [AI Agent 联网搜索开源工具榜](rankings/ai-agent-search.md)（2026-10-04 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-agent-search)
 - [AI 页面与 UI 设计十大 Skill 榜](rankings/ai-design-skills.md)（2026-09-02 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-design-skills)
@@ -188,15 +188,15 @@ OpenRouter 真实 API 调用量、全球 AI 研发机构实力榜与国内 AI Ap
 
 GitHub 每周热门飙升项目、累计 Star 总榜与月度增长榜
 
-- [GitHub 本周热门开源项目 TOP10](rankings/github-weekly.md)（2026-12-19 · 14 期快照）— [在线交互版](https://aimmme.com/rankings/github-weekly)
-- [GitHub 累计 Star 总榜 TOP10](rankings/github-star-total.md)（2026-12-19 · 9 期快照）— [在线交互版](https://aimmme.com/rankings/github-star-total)
-- [GitHub 月度新增 Star 飙升榜 TOP10](rankings/github-monthly-growth.md)（2026-12-19 · 9 期快照）— [在线交互版](https://aimmme.com/rankings/github-monthly-growth)
+- [GitHub 本周热门开源项目 TOP10](rankings/github-weekly.md)（2026-12-20 · 15 期快照）— [在线交互版](https://aimmme.com/rankings/github-weekly)
+- [GitHub 累计 Star 总榜 TOP10](rankings/github-star-total.md)（2026-12-20 · 10 期快照）— [在线交互版](https://aimmme.com/rankings/github-star-total)
+- [GitHub 月度新增 Star 飙升榜 TOP10](rankings/github-monthly-growth.md)（2026-12-20 · 10 期快照）— [在线交互版](https://aimmme.com/rankings/github-monthly-growth)
 
 ### 开发者技术趋势
 
 TIOBE 编程语言流行度与 DB-Engines 数据库年度增长榜
 
-- [TIOBE 编程语言排行榜 TOP10](rankings/tiobe-languages.md)（2026-12-27 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/tiobe-languages)
+- [TIOBE 编程语言排行榜 TOP10](rankings/tiobe-languages.md)（2026-12-20 · 3 期快照）— [在线交互版](https://aimmme.com/rankings/tiobe-languages)
 - [DB-Engines 数据库年度热度增长榜](rankings/db-engines-growth.md)（2026-09-13 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/db-engines-growth)
 
 ---
