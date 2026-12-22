@@ -3,24 +3,24 @@
 > GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 - **所属领域**：GitHub 开源热榜
-- **最新期数**：2026-12-20 周榜（采集日期：2026-12-20）
+- **最新期数**：2026-12-22 周榜（采集日期：2026-12-22）
 - **数据来源**：GitHub Trending Weekly（https://github.com/trending?since=weekly）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly)
 
-## 最新榜单（2026-12-20）
+## 最新榜单（2026-12-22）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [BitterSecurity/Decepticon](https://aimmme.com/project/bittersecurity-decepticon) | BitterSecurity | **+9,188** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
-| **#2** | — | [twobirdsfly/Hentai-Park](https://aimmme.com/project/twobirdsfly-hentai-park) | twobirdsfly | **+11,441** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
-| **#3** | ↑1 | [openai/plugins](https://aimmme.com/project/openai-plugins) | openai | **+3,634** | Star openai / plugins OpenAI Plugins |
-| **#4** | ↓1 | [mksglu/context-mode](https://aimmme.com/project/mksglu-context-mode) | mksglu | **+5,515** | 精简 AI 编程工具输出，保留会话记忆 |
-| **#5** | ↑3 | [shanraisshan/claude-code-best-practice](https://aimmme.com/project/shanraisshan-claude-code-best-practice) | shanraisshan | **+4,166** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
-| **#6** | — | [Ray-lea/Argus](https://aimmme.com/project/ray-lea-argus) | Ray-lea | **+11,610** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| **#7** | ↓2 | [langbot-app/LangBot](https://aimmme.com/project/langbot-app-langbot) | langbot-app | **+2,531** | Star langbot-app / LangBot AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica |
-| **#8** | ↑2 | [magnitudedev/magnitude](https://aimmme.com/project/magnitudedev-magnitude) | magnitudedev | **+4,755** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
-| **#9** | 🆕 NEW | [NousResearch/hermes-agent](https://aimmme.com/project/nousresearch-hermes-agent) | NousResearch | **+3,944** | Star NousResearch / hermes-agent The agent that grows with you |
-| **#10** | 🆕 NEW | [shiyu-coder/Kronos](https://aimmme.com/project/shiyu-coder-kronos) | shiyu-coder | **+1,443** | Star shiyu-coder / Kronos Kronos: A Foundation Model for the Language of Financial Markets |
+| **#1** | — | [BitterSecurity/Decepticon](https://aimmme.com/project/bittersecurity-decepticon) | BitterSecurity | **+8,514** | Star BitterSecurity / Decepticon Autonomous Hacking Agent for Red Team |
+| **#2** | 🆕 NEW | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+6,203** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
+| **#3** | — | [openai/plugins](https://aimmme.com/project/openai-plugins) | openai | **+3,891** | Star openai / plugins OpenAI Plugins |
+| **#4** | ↑1 | [shanraisshan/claude-code-best-practice](https://aimmme.com/project/shanraisshan-claude-code-best-practice) | shanraisshan | **+4,857** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
+| **#5** | ↓3 | [twobirdsfly/Hentai-Park](https://aimmme.com/project/twobirdsfly-hentai-park) | twobirdsfly | **+9,060** | Star twobirdsfly / Hentai-Park 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| **#6** | — | [Ray-lea/Argus](https://aimmme.com/project/ray-lea-argus) | Ray-lea | **+11,237** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| **#7** | 🆕 NEW | [google-gemini/gemini-skills](https://aimmme.com/project/google-gemini-gemini-skills) | google-gemini | **+2,247** | Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions |
+| **#8** | 🆕 NEW | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+830** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
+| **#9** | 🆕 NEW | [mattpocock/skills](https://aimmme.com/project/mattpocock-skills) | mattpocock | **+7,815** | 给编程 AI 补上需求、测试和重构技能。 |
+| **#10** | ↓2 | [magnitudedev/magnitude](https://aimmme.com/project/magnitudedev-magnitude) | magnitudedev | **+4,335** | Star magnitudedev / magnitude Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-22 周榜](../archives/github-weekly/2026-12-22.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-22)
 - [2026-12-20 周榜](../archives/github-weekly/2026-12-20.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-20)
 - [2026-12-19 周榜](../archives/github-weekly/2026-12-19.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-19)
 - [2026-12-16 周榜](../archives/github-weekly/2026-12-16.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-16)
