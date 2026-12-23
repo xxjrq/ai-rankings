@@ -3,24 +3,24 @@
 > skills.sh 生态开发者每周真实安装量 TOP10，附一键安装命令
 
 - **所属领域**：编程与 Agent 生态
-- **最新期数**：2026-12-22 周榜（采集日期：2026-12-22）
+- **最新期数**：2026-12-23 周榜（采集日期：2026-12-23）
 - **数据来源**：skills.sh（https://skills.sh/）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/codex-skills-weekly](https://aimmme.com/rankings/codex-skills-weekly)
 
-## 最新榜单（2026-12-22）
+## 最新榜单（2026-12-23）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 周安装量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [ai-video-generation](https://aimmme.com/project/skill-ai-video-generation) | beltsh/superpowers | **181,593** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 969,498 次。 |
-| **#2** | — | [ai-image-generation](https://aimmme.com/project/skill-ai-image-generation) | beltsh/superpowers | **181,499** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 969,037 次。 |
-| **#3** | — | [ai-avatar-video](https://aimmme.com/project/skill-ai-avatar-video) | beltsh/superpowers | **181,497** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 969,004 次。 |
-| **#4** | — | [twitter-automation](https://aimmme.com/project/skill-twitter-automation) | beltsh/superpowers | **181,495** | 来自 beltsh/superpowers 的 Agent Skill，累计安装 968,992 次。 |
-| **#5** | ↑1 | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **140,132** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,190,108 次。 |
-| **#6** | ↓1 | [design-mobile-apps](https://aimmme.com/project/skill-design-mobile-apps) | designed-by-ai/skills | **118,650** | 来自 designed-by-ai/skills 的 Agent Skill，累计安装 2,118,237 次。 |
-| **#7** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **87,889** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,898,306 次。 |
-| **#8** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **72,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,985,901 次。 |
-| **#9** | 🆕 NEW | [ui-taste](https://aimmme.com/project/skill-ui-taste) | uizze.sh | **70,883** | 来自 uizze.sh 的 Agent Skill，累计安装 1,263,022 次。 |
-| **#10** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **70,543** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,010,227 次。 |
+| **#1** | ↑4 | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **140,150** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,219,223 次。 |
+| **#2** | ↑5 | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **87,889** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,908,855 次。 |
+| **#3** | ↑5 | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **72,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,995,875 次。 |
+| **#4** | ↑6 | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **70,543** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,020,031 次。 |
+| **#5** | 🆕 NEW | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **69,057** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,892,907 次。 |
+| **#6** | 🆕 NEW | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **67,596** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,755,497 次。 |
+| **#7** | 🆕 NEW | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **64,154** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 515,672 次。 |
+| **#8** | 🆕 NEW | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **64,015** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 509,463 次。 |
+| **#9** | 🆕 NEW | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **54,679** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,147,770 次。 |
+| **#10** | 🆕 NEW | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **50,384** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 642,269 次。 |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-23 周榜](../archives/codex-skills-weekly/2026-12-23.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-23)
 - [2026-12-22 周榜](../archives/codex-skills-weekly/2026-12-22.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-22)
 - [2026-12-20 周榜](../archives/codex-skills-weekly/2026-12-20.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-20)
 - [2026-12-14 周榜](../archives/codex-skills-weekly/2026-12-14.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-14)
