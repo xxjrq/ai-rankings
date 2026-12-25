@@ -40,16 +40,16 @@ skills.sh 生态开发者每周真实安装量 TOP10，附一键安装命令
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 周安装量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **140,150** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,249,571 次。 |
-| **#2** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **87,889** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,918,241 次。 |
-| **#3** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **72,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,014,259 次。 |
-| **#4** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **70,543** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,037,981 次。 |
-| **#5** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **69,057** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,910,328 次。 |
-| **#6** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **67,596** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,772,605 次。 |
-| **#7** | — | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **64,154** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 531,555 次。 |
-| **#8** | — | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **64,015** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 525,300 次。 |
-| **#9** | — | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **54,679** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,160,810 次。 |
-| **#10** | — | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **50,384** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 654,380 次。 |
+| **#1** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **140,150** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,251,154 次。 |
+| **#2** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **87,889** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,918,803 次。 |
+| **#3** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **72,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,015,488 次。 |
+| **#4** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **70,543** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,039,165 次。 |
+| **#5** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **69,057** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,911,502 次。 |
+| **#6** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **67,596** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,773,725 次。 |
+| **#7** | — | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **64,154** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 532,600 次。 |
+| **#8** | — | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **64,015** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 526,401 次。 |
+| **#9** | — | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **54,679** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,161,742 次。 |
+| **#10** | — | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **50,384** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 655,252 次。 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/codex-skills-weekly](https://aimmme.com/rankings/codex-skills-weekly) · [Markdown 全表](rankings/codex-skills-weekly.md)
 
@@ -59,15 +59,15 @@ Artificial Analysis 综合智能指数追踪与往期升降对比
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 综合智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **65** | 126 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
+| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **65** | 125 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
 | **#2** | — | [Claude Fable 5.2](https://aimmme.com/models/claude-fable-5-2) | Anthropic | **62** | 107 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
 | **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **61** | 46 tok/s · 编程 66% · $8/$40 per 1M · 1M 上下文 |
-| **#4** | ↑1 | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **59** | 128 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
-| **#5** | ↓1 | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **59** | 170 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
-| **#6** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **55** | 76 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
+| **#4** | ↑1 | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **59** | 127 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#5** | ↓1 | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **59** | 169 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
+| **#6** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **55** | 75 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
 | **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **55** | 233 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
-| **#8** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **54** | 62 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
-| **#9** | — | [Gemini 4 Hydrogen](https://aimmme.com/models/gemini-4-hydrogen) | Google | **51** | 209 tok/s · 编程 56% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#8** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **54** | 63 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
+| **#9** | — | [Gemini 4 Hydrogen](https://aimmme.com/models/gemini-4-hydrogen) | Google | **51** | 206 tok/s · 编程 56% · $1.5/$7.5 per 1M · 1M 上下文 |
 | **#10** | — | [GPT-6.1 Terra](https://aimmme.com/models/gpt-6-1-terra) | OpenAI | **47** | 62 tok/s · 编程 57% · $1/$5 per 1M · 1M 上下文 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm) · [Markdown 全表](rankings/global-llm.md)
@@ -116,15 +116,15 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Terminal-Bench | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **73.7%** | 126 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
+| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **73.7%** | 125 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
 | **#2** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Kimi | **67.2%** | 32 tok/s · 编程 69% · $2/$10 per 1M · 1M 上下文 |
 | **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **66.7%** | 46 tok/s · 编程 67% · $8/$40 per 1M · 1M 上下文 |
-| **#4** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **65.2%** | 76 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
-| **#5** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 128 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
-| **#6** | — | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **62.6%** | 170 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
+| **#4** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **65.2%** | 75 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
+| **#5** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 127 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#6** | — | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **62.6%** | 169 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
 | **#7** | ↑1 | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **62.1%** | 233 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
 | **#8** | ↓1 | [Claude Fable 5.2](https://aimmme.com/models/claude-fable-5-2) | Anthropic | **61.6%** | 109 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
-| **#9** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **60.1%** | 62 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
+| **#9** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **60.1%** | 63 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
 | **#10** | ↑1 | [Kimi K3.2 Flash](https://aimmme.com/models/kimi-k3-2-flash) | Kimi | **58.6%** | 编程 59% · $0.3/$1.2 per 1M · 1.0M 上下文 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/coding-agent-models](https://aimmme.com/rankings/coding-agent-models) · [Markdown 全表](rankings/coding-agent-models.md)
