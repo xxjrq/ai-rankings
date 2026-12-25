@@ -3,24 +3,24 @@
 > 全网累计安装次数最高的 10 大 AI 编程技能
 
 - **所属领域**：编程与 Agent 生态
-- **最新期数**：2026-12-23 总榜（采集日期：2026-12-23）
+- **最新期数**：2026-12-25 总榜（采集日期：2026-12-25）
 - **数据来源**：skills.sh All Time（https://skills.sh/）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/skills-all-time](https://aimmme.com/rankings/skills-all-time)
 
-## 最新榜单（2026-12-23）
+## 最新榜单（2026-12-25）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 累计下载量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **4,908,855** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,908,855 次。 |
-| **#2** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **2,219,223** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,219,223 次。 |
-| **#3** | ↑1 | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **2,020,031** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,020,031 次。 |
-| **#4** | ↑1 | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **1,995,875** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,995,875 次。 |
-| **#5** | ↑1 | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **1,892,907** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,892,907 次。 |
-| **#6** | ↑1 | [grill-me](https://aimmme.com/project/skill-grill-me) | mattpocock/skills | **1,756,547** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,756,547 次。 |
-| **#7** | ↑1 | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **1,755,497** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,755,497 次。 |
-| **#8** | ↑2 | [grill-with-docs](https://aimmme.com/project/skill-grill-with-docs) | mattpocock/skills | **1,487,559** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,487,559 次。 |
-| **#9** | 🆕 NEW | [improve-codebase-architecture](https://aimmme.com/project/skill-improve-codebase-architecture) | mattpocock/skills | **1,410,109** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,410,109 次。 |
-| **#10** | 🆕 NEW | [tdd](https://aimmme.com/project/skill-tdd) | mattpocock/skills | **1,388,513** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,388,513 次。 |
+| **#1** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **4,918,241** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,918,241 次。 |
+| **#2** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **2,249,571** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,249,571 次。 |
+| **#3** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **2,037,981** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,037,981 次。 |
+| **#4** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **2,014,259** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,014,259 次。 |
+| **#5** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **1,910,328** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,910,328 次。 |
+| **#6** | ↑1 | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **1,772,605** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,772,605 次。 |
+| **#7** | ↓1 | [grill-me](https://aimmme.com/project/skill-grill-me) | mattpocock/skills | **1,764,428** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,764,428 次。 |
+| **#8** | — | [grill-with-docs](https://aimmme.com/project/skill-grill-with-docs) | mattpocock/skills | **1,493,380** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,493,380 次。 |
+| **#9** | — | [improve-codebase-architecture](https://aimmme.com/project/skill-improve-codebase-architecture) | mattpocock/skills | **1,415,139** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,415,139 次。 |
+| **#10** | — | [tdd](https://aimmme.com/project/skill-tdd) | mattpocock/skills | **1,393,838** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,393,838 次。 |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-25 总榜](../archives/skills-all-time/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/skills-all-time/2026-12-25)
 - [2026-12-23 总榜](../archives/skills-all-time/2026-12-23.md) · [在线交互版](https://aimmme.com/rankings/skills-all-time/2026-12-23)
 - [2026-12-22 总榜](../archives/skills-all-time/2026-12-22.md) · [在线交互版](https://aimmme.com/rankings/skills-all-time/2026-12-22)
 - [2026-12-20 总榜](../archives/skills-all-time/2026-12-20.md) · [在线交互版](https://aimmme.com/rankings/skills-all-time/2026-12-20)
