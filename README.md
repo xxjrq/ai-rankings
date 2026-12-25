@@ -72,22 +72,22 @@ Artificial Analysis 综合智能指数追踪与往期升降对比
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm) · [Markdown 全表](rankings/global-llm.md)
 
-### 国产大模型综合实力排行榜（2026-12-04）
+### 国产大模型综合实力排行榜（2026-12-17）
 
 Kimi、DeepSeek、GLM、Qwen、MiniMax 等国产头部模型月度对局榜
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 对局得分率 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | 🆕 NEW | [MiniMax-M4](https://suyoumo.github.io/llm-leaderboard/monthly/) | MiniMax | **89.8%** | 发布：2026-12-01 |
-| **#2** | ↓1 | [Kimi K3.1 Pro](https://suyoumo.github.io/llm-leaderboard/monthly/) | Moonshot | **89.8%** | 发布：2026-10-24 |
-| **#3** | ↓1 | [Qwen4-Max](https://suyoumo.github.io/llm-leaderboard/monthly/) | Qwen | **88.5%** | 发布：2026-11-11 |
-| **#4** | ↓1 | [Hy4](https://suyoumo.github.io/llm-leaderboard/monthly/) | Tencent | **84.1%** | 发布：2026-11-04 |
-| **#5** | — | [DeepSeek-V4.1-Flash-1017](https://suyoumo.github.io/llm-leaderboard/monthly/) | DeepSeek | **81.6%** | 发布：2026-10-17 |
-| **#6** | 🆕 NEW | [GLM-5.4](https://suyoumo.github.io/llm-leaderboard/monthly/) | Zhipu AI | **80.8%** | 发布：2026-12-01 |
-| **#7** | ↓1 | [Qwen3.8-Max-0902](https://suyoumo.github.io/llm-leaderboard/monthly/) | Qwen | **80.4%** | 发布：2026-09-02 |
-| **#8** | 🆕 NEW | [Step 5](https://suyoumo.github.io/llm-leaderboard/monthly/) | StepFun | **79.4%** | 发布：2026-11-20 |
-| **#9** | — | [Atria Dawn](https://suyoumo.github.io/llm-leaderboard/monthly/) | SH_AI_Lab | **78.1%** | 发布：2026-10-19 · 后训练 |
-| **#10** | ↓3 | [Ling-3.1-Flash-1019](https://suyoumo.github.io/llm-leaderboard/monthly/) | InclusionAI | **78.0%** | 发布：2026-10-19 |
+| **#1** | — | [MiniMax-M4](https://aimmme.com/models/minimax-m4) | MiniMax | **89.7%** | 全球 #16 · 发布：2026-12-01 |
+| **#2** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Moonshot | **89.5%** | 全球 #17 · 发布：2026-10-24 |
+| **#3** | — | [Qwen4-Max](https://aimmme.com/models/qwen4-max) | Qwen | **87.3%** | 全球 #20 · 发布：2026-11-11 |
+| **#4** | 🆕 NEW | [DeepSeek-V4.1-Flash-1214](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **86.5%** | 全球 #22 · 发布：2026-12-14 |
+| **#5** | ↓1 | [Hy4](https://aimmme.com/models/tencent-hy4) | Tencent | **82.1%** | 全球 #27 · 发布：2026-11-04 |
+| **#6** | — | [GLM-5.4](https://aimmme.com/models/glm-5-4) | Zhipu AI | **81.7%** | 全球 #29 · 发布：2026-12-01 |
+| **#7** | ↓2 | [DeepSeek-V4.1-Flash-1017](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **81.5%** | 全球 #30 · 发布：2026-10-17 |
+| **#8** | ↓1 | [Qwen3.8-Max-0902](https://aimmme.com/models/qwen3-8-max) | Qwen | **79.1%** | 全球 #34 · 发布：2026-09-02 |
+| **#9** | ↓1 | [Step 5](https://aimmme.com/models/step-5) | StepFun | **76.3%** | 全球 #37 · 发布：2026-11-20 |
+| **#10** | ↓1 | [Atria Dawn](https://aimmme.com/models/atria-dawn) | SH_AI_Lab | **76.1%** | 全球 #38 · 发布：2026-10-19 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/domestic-llm](https://aimmme.com/rankings/domestic-llm) · [Markdown 全表](rankings/domestic-llm.md)
 
@@ -157,7 +157,7 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 全球综合智能、国产大模型、视频生成、文生图、开源模型、推理速度与性价比全维榜
 
 - [全球 AI 大模型综合智能排行榜](rankings/global-llm.md)（2026-12-25 · 13 期快照）— [在线交互版](https://aimmme.com/rankings/global-llm)
-- [国产大模型综合实力排行榜](rankings/domestic-llm.md)（2026-12-04 · 5 期快照）— [在线交互版](https://aimmme.com/rankings/domestic-llm)
+- [国产大模型综合实力排行榜](rankings/domestic-llm.md)（2026-12-17 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/domestic-llm)
 - [AI 视频生成大模型排行榜](rankings/video-models.md)（2026-12-25 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/video-models)
 - [AI 图生视频能力榜](rankings/image-to-video.md)（2026-12-25 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/image-to-video)
 - [AI 文生图大模型排行榜](rankings/image-models.md)（2026-12-25 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/image-models)
@@ -181,7 +181,7 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 OpenRouter 真实 API 调用量、全球 AI 研发机构实力榜与国内 AI App 月活
 
 - [全球 AI 模型公司实力榜](rankings/ai-companies.md)（2026-12-25 · 8 期快照）— [在线交互版](https://aimmme.com/rankings/ai-companies)
-- [全球大模型 API 调用量周榜](rankings/llm-usage-openrouter.md)（2026-12-04 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter)
+- [全球大模型 API 调用量周榜](rankings/llm-usage-openrouter.md)（2026-12-24 · 7 期快照）— [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter)
 - [国内 AI 原生 App 月活榜 TOP10](rankings/ai-apps-china.md)（2026-07-14 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-apps-china)
 
 ### GitHub 开源热榜

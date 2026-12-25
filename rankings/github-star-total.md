@@ -11,16 +11,16 @@
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 累计 Stars | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [codecrafters-io/build-your-own-x](https://aimmme.com/project/codecrafters-io-build-your-own-x) | codecrafters-io | **570,970** | 通过重建熟悉的技术项目来学习编程原理。 |
-| **#2** | — | [sindresorhus/awesome](https://aimmme.com/project/sindresorhus-awesome) | sindresorhus | **558,142** | 汇集多主题的精选资源清单。 |
-| **#3** | — | [morluto/rea](https://aimmme.com/project/morluto-rea) | morluto | **510,190** | 使用 Agent 对应用行为到原生二进制进行逆向分析。 |
-| **#4** | — | [public-apis/public-apis](https://aimmme.com/project/public-apis-public-apis) | public-apis | **506,223** | 整理可免费使用的公共 API。 |
+| **#1** | — | [codecrafters-io/build-your-own-x](https://aimmme.com/project/codecrafters-io-build-your-own-x) | codecrafters-io | **570,975** | 通过重建熟悉的技术项目来学习编程原理。 |
+| **#2** | — | [sindresorhus/awesome](https://aimmme.com/project/sindresorhus-awesome) | sindresorhus | **558,154** | 汇集多主题的精选资源清单。 |
+| **#3** | — | [morluto/rea](https://aimmme.com/project/morluto-rea) | morluto | **510,209** | 使用 Agent 对应用行为到原生二进制进行逆向分析。 |
+| **#4** | — | [public-apis/public-apis](https://aimmme.com/project/public-apis-public-apis) | public-apis | **506,225** | 整理可免费使用的公共 API。 |
 | **#5** | — | [freeCodeCamp/freeCodeCamp](https://aimmme.com/project/freecodecamp-freecodecamp) | freeCodeCamp | **460,547** | 开源编程学习平台与课程代码库。 |
-| **#6** | — | [EbookFoundation/free-programming-books](https://aimmme.com/project/ebookfoundation-free-programming-books) | EbookFoundation | **404,314** | 整理免费的编程学习书籍。 |
-| **#7** | — | [openclaw/openclaw](https://aimmme.com/project/openclaw-openclaw) | openclaw | **396,766** | 跨操作系统与平台执行任务的 AI Agent。 |
-| **#8** | — | [donnemartin/system-design-primer](https://aimmme.com/project/donnemartin-system-design-primer) | donnemartin | **381,412** | 提供系统设计学习指南和面试准备资料。 |
+| **#6** | — | [EbookFoundation/free-programming-books](https://aimmme.com/project/ebookfoundation-free-programming-books) | EbookFoundation | **404,315** | 整理免费的编程学习书籍。 |
+| **#7** | — | [openclaw/openclaw](https://aimmme.com/project/openclaw-openclaw) | openclaw | **396,767** | 跨操作系统与平台执行任务的 AI Agent。 |
+| **#8** | — | [donnemartin/system-design-primer](https://aimmme.com/project/donnemartin-system-design-primer) | donnemartin | **381,413** | 提供系统设计学习指南和面试准备资料。 |
 | **#9** | — | [nilbuild/developer-roadmap](https://aimmme.com/project/nilbuild-developer-roadmap) | nilbuild | **374,537** | 提供交互式开发路线图与学习指南。 |
-| **#10** | — | [jwasham/coding-interview-university](https://aimmme.com/project/jwasham-coding-interview-university) | jwasham | **366,118** | 汇编计算机科学课程与面试学习计划。 |
+| **#10** | — | [jwasham/coding-interview-university](https://aimmme.com/project/jwasham-coding-interview-university) | jwasham | **366,119** | 汇编计算机科学课程与面试学习计划。 |
 
 ### 统计口径
 
