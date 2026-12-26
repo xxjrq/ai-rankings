@@ -3,24 +3,24 @@
 > GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 - **所属领域**：GitHub 开源热榜
-- **最新期数**：2026-12-25 周榜（采集日期：2026-12-25）
+- **最新期数**：2026-12-26 周榜（采集日期：2026-12-26）
 - **数据来源**：GitHub Trending Weekly（https://github.com/trending?since=weekly）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly)
 
-## 最新榜单（2026-12-25）
+## 最新榜单（2026-12-26）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+9,476** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
-| **#2** | ↑3 | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+2,094** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
-| **#3** | ↑7 | [fastrepl/anarlog](https://aimmme.com/project/fastrepl-anarlog) | fastrepl | **+3,757** | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
-| **#4** | ↓1 | [shanraisshan/claude-code-best-practice](https://aimmme.com/project/shanraisshan-claude-code-best-practice) | shanraisshan | **+3,798** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
-| **#5** | 🆕 NEW | [kalil0321/reverse-api-engineer](https://aimmme.com/project/kalil0321-reverse-api-engineer) | kalil0321 | **+3,416** | Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
-| **#6** | ↑2 | [google-gemini/gemini-skills](https://aimmme.com/project/google-gemini-gemini-skills) | google-gemini | **+2,406** | Star google-gemini / gemini-skills Skills for the Gemini API, SDK and model/agent interactions |
-| **#7** | ↓5 | [openai/plugins](https://aimmme.com/project/openai-plugins) | openai | **+2,416** | Star openai / plugins OpenAI Plugins |
-| **#8** | ↓1 | [Ray-lea/Argus](https://aimmme.com/project/ray-lea-argus) | Ray-lea | **+11,887** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
-| **#9** | 🆕 NEW | [HKUDS/Vibe-Trading](https://aimmme.com/project/hkuds-vibe-trading) | HKUDS | **+3,183** | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
-| **#10** | 🆕 NEW | [sickn33/agentic-awesome-skills](https://aimmme.com/project/sickn33-agentic-awesome-skills) | sickn33 | **+3,231** | Sponsor Star sickn33 / agentic-awesome-skills 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| **#1** | — | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+9,306** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
+| **#2** | — | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+2,137** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
+| **#3** | ↑2 | [kalil0321/reverse-api-engineer](https://aimmme.com/project/kalil0321-reverse-api-engineer) | kalil0321 | **+4,978** | Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| **#4** | ↓1 | [fastrepl/anarlog](https://aimmme.com/project/fastrepl-anarlog) | fastrepl | **+4,169** | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
+| **#5** | ↓1 | [shanraisshan/claude-code-best-practice](https://aimmme.com/project/shanraisshan-claude-code-best-practice) | shanraisshan | **+2,788** | Star shanraisshan / claude-code-best-practice from vibe coding to agentic engineering - practice makes claude perfect |
+| **#6** | 🆕 NEW | [NVIDIA/garak](https://aimmme.com/project/nvidia-garak) | NVIDIA | **+2,675** | Star NVIDIA / garak the LLM vulnerability scanner |
+| **#7** | ↑2 | [HKUDS/Vibe-Trading](https://aimmme.com/project/hkuds-vibe-trading) | HKUDS | **+3,482** | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
+| **#8** | ↑2 | [sickn33/agentic-awesome-skills](https://aimmme.com/project/sickn33-agentic-awesome-skills) | sickn33 | **+3,351** | Sponsor Star sickn33 / agentic-awesome-skills 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| **#9** | ↓1 | [Ray-lea/Argus](https://aimmme.com/project/ray-lea-argus) | Ray-lea | **+11,506** | Star Ray-lea / Argus 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| **#10** | 🆕 NEW | [immich-app/immich](https://aimmme.com/project/immich-app-immich) | immich-app | **+2,295** | Star immich-app / immich High performance self-hosted photo and video management solution. |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-26 周榜](../archives/github-weekly/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-26)
 - [2026-12-25 周榜](../archives/github-weekly/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-25)
 - [2026-12-23 周榜](../archives/github-weekly/2026-12-23.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-23)
 - [2026-12-22 周榜](../archives/github-weekly/2026-12-22.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-22)

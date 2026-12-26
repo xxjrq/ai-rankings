@@ -3,59 +3,59 @@
 > 全球文生视频 / 图生视频模型盲测 Elo 竞技场榜单
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-12-25 TOP45（采集日期：2026-12-25）
+- **最新期数**：2026-12-26 TOP45（采集日期：2026-12-26）
 - **数据来源**：Artificial Analysis Video Arena (T2V)（https://artificialanalysis.ai/video/leaderboard/text-to-video）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/video-models](https://aimmme.com/rankings/video-models)
 
-## 最新榜单（2026-12-25）
+## 最新榜单（2026-12-26）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Elo 盲测分 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
 | **#1** | — | [Kling 4.5 Preview](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1269** | 发布 2026-12-14 · 4,842 次盲测 · $14.76/分钟 |
 | **#2** | — | [Muse Video 2 (720p)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Meta | **1262** | 发布 2026-12-16 · 6,289 次盲测 · $4.80/分钟 |
-| **#3** | 🆕 NEW | [Dreamina Seedance 2.6](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1238** | 发布 2026-12-16 · 4,480 次盲测 · $37.32/分钟 |
-| **#4** | ↓1 | [PixVerse V7](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **1208** | 发布 2026-12-15 · 5,956 次盲测 · $8.45/分钟 |
-| **#5** | ↓1 | [HappyWan](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba | **1197** | 发布 2026-12-07 · 4,350 次盲测 · $12.00/分钟 |
-| **#6** | ↓1 | [Agnes Video 3.0 Preview](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sapiens AI | **1174** | 发布 2026-12-08 · 7,464 次盲测 · $4.80/分钟 |
-| **#7** | ↓1 | [Utopai X](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Utopai Studios | **1172** | 发布 2026-09-30 · 10,391 次盲测 |
-| **#8** | ↓1 | [Wan 3.0](https://artificialanalysis.ai/video/model-families/wan) | Alibaba | **1168** | 发布 2026-08-19 · 10,999 次盲测 · $12.00/分钟 |
-| **#9** | ↓1 | [MiniMax H3 (768p)](https://artificialanalysis.ai/video/model-families/minimax-hailuo) | MiniMax | **1162** | 发布 2026-07-30 · 11,139 次盲测 · $4.80/分钟 · 开放权重 |
-| **#10** | ↓1 | [Hyperflow H3](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Video Rebirth | **1157** | 发布 2026-09-17 · 7,734 次盲测 · $9.00/分钟 · 开放权重 |
-| **#11** | ↓1 | [Dreamina Seedance 2.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1152** | 发布 2026-07-31 · 11,037 次盲测 · $34.12/分钟 |
-| **#12** | ↓1 | [FLUX 3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1150** | 发布 2026-10-19 · 7,465 次盲测 · $8.70/分钟 |
-| **#13** | ↓1 | [Gemini Omni Flash 1.2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **1149** | 发布 2026-11-05 · 8,553 次盲测 · $6.26/分钟 |
-| **#14** | ↓1 | [MAGI-2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sand.ai | **1149** | 发布 2026-11-24 · 7,265 次盲测 · $4.80/分钟 |
-| **#15** | ↓1 | [MiniMax H3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1149** | 发布 2026-08-26 · 7,420 次盲测 · $9.60/分钟 |
-| **#16** | ↓1 | [HeyGen Video 1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | HeyGen | **1146** | 发布 2026-10-13 · 10,097 次盲测 · $2.40/分钟 |
-| **#17** | ↓1 | [Kling 4.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1143** | 发布 2026-10-15 · 5,722 次盲测 · $12.60/分钟 |
-| **#18** | ↓1 | [Dreamina Seedance 2.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1136** | 发布 2026-03-18 · 10,115 次盲测 · $22.45/分钟 |
-| **#19** | ↓1 | [FLUX 3](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Black Forest Labs | **1135** | 发布 2026-07-23 · 10,089 次盲测 · $14.40/分钟 |
-| **#20** | ↓1 | [SkyReels V4](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Skywork AI | **1134** | 发布 2026-03-18 · 8,423 次盲测 · $21.00/分钟 |
-| **#21** | ↓1 | [P-Video-2-Pro](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Pruna AI | **1124** | 发布 2026-09-17 · 6,960 次盲测 · $5.70/分钟 |
-| **#22** | ↓1 | [Gemini Omni Flash 1.1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **1119** | 发布 2026-08-28 · 11,441 次盲测 · $9.12/分钟 |
-| **#23** | ↓1 | [Pika H3 Flex](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Pika Art | **1119** | 发布 2026-10-29 · 8,033 次盲测 · $2.10/分钟 · 开放权重 |
-| **#24** | ↓1 | [Dreamina Seedance 2.5 Flash (720p)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1117** | 发布 2026-11-12 · 5,074 次盲测 · $9.00/分钟 |
-| **#25** | ↓1 | [Vivix W1.2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Vivix | **1109** | 发布 2026-11-28 · 4,444 次盲测 · $0.90/分钟 |
-| **#26** | ↓1 | [FLUX 3.1 (Quality)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Black Forest Labs | **1097** | 发布 2026-12-09 · 3,878 次盲测 · $13.20/分钟 |
-| **#27** | ↓1 | [Agnes-Video-2.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sapiens AI | **1068** | 发布 2026-08-22 · 8,920 次盲测 · $2.40/分钟 |
-| **#28** | ↓1 | [Grok Imagine Video 1.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | SpaceXAI | **1049** | 发布 2026-05-30 · 8,976 次盲测 · $15.00/分钟 |
-| **#29** | ↓1 | [HappyHorse-1.1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba-ATH | **1044** | 发布 2026-06-22 · 10,433 次盲测 · $10.80/分钟 |
-| **#30** | ↓1 | [PixVerse V6 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **1043** | 发布 2026-10-22 · 5,283 次盲测 · $7.47/分钟 |
-| **#31** | ↓1 | [Wan2.7-260612](https://artificialanalysis.ai/video/model-families/wan) | Alibaba | **1031** | 发布 2026-06-12 · 9,650 次盲测 · $9.00/分钟 |
-| **#32** | ↓1 | [HappyHorse-1.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba-ATH | **1029** | 发布 2026-04-07 · 8,802 次盲测 · $14.40/分钟 |
-| **#33** | ↓1 | [Kling 3.0 Omni 1080p (Pro)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1012** | 发布 2026-02-04 · 8,553 次盲测 · $8.40/分钟 |
-| **#34** | ↓1 | [Kling 3.0 1080p (Pro)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1000** | 发布 2026-02-04 · 9,739 次盲测 · $10.08/分钟 |
-| **#35** | ↓1 | [Grok Imagine Video 1.5 Lite](https://artificialanalysis.ai/video/leaderboard/text-to-video) | SpaceXAI | **987** | 发布 2026-08-26 · 11,214 次盲测 · $8.40/分钟 |
-| **#36** | ↓1 | [PixVerse V6](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **973** | 发布 2026-03-23 · 5,456 次盲测 · $6.13/分钟 |
-| **#37** | ↓1 | [Veo 3.1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **962** | 发布 2026-01-30 · 8,248 次盲测 · $24.00/分钟 |
-| **#38** | ↓1 | [Veo 3.1 Fast](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **950** | 发布 2026-01-30 · 9,171 次盲测 · $7.20/分钟 |
-| **#39** | ↓1 | [Veo 3.1 Lite](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **950** | 发布 2026-03-31 · 8,138 次盲测 · $4.80/分钟 |
-| **#40** | ↓1 | [LTX-2.5 Fast](https://artificialanalysis.ai/video/model-families/ltx) | Lightricks | **933** | 发布 2026-08-11 · 8,066 次盲测 · $7.80/分钟 · 开放权重 |
-| **#41** | ↓1 | [LTX-2.5 Pro](https://artificialanalysis.ai/video/model-families/ltx) | Lightricks | **931** | 发布 2026-08-11 · 7,915 次盲测 · $10.20/分钟 · 开放权重 |
-| **#42** | ↓1 | [Runway Gen-4.5 (720p)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Runway | **910** | 发布 2025-12-01 · 6,285 次盲测 · $7.20/分钟 |
-| **#43** | ↓1 | [Vidu Q3 Pro](https://artificialanalysis.ai/video/model-families/vidu) | Vidu | **928** | 发布 2026-01-30 · 8,871 次盲测 · $7.20/分钟 |
-| **#44** | ↓1 | [Vidu Q3 Turbo](https://artificialanalysis.ai/video/model-families/vidu) | Vidu | **900** | 发布 2026-02-09 · 8,453 次盲测 · $3.90/分钟 |
-| **#45** | ↓1 | [Kling O1 Pro (January)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **888** | 发布 2026-01-13 · 6,277 次盲测 · $6.72/分钟 |
+| **#3** | — | [Dreamina Seedance 2.6](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1238** | 发布 2026-12-16 · 4,481 次盲测 · $37.32/分钟 |
+| **#4** | — | [PixVerse V7](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **1208** | 发布 2026-12-15 · 5,956 次盲测 · $8.45/分钟 |
+| **#5** | — | [HappyWan](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba | **1197** | 发布 2026-12-07 · 4,350 次盲测 · $12.00/分钟 |
+| **#6** | — | [Agnes Video 3.0 Preview](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sapiens AI | **1174** | 发布 2026-12-08 · 7,464 次盲测 · $4.80/分钟 |
+| **#7** | — | [Utopai X](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Utopai Studios | **1172** | 发布 2026-09-30 · 10,391 次盲测 |
+| **#8** | — | [Wan 3.0](https://artificialanalysis.ai/video/model-families/wan) | Alibaba | **1168** | 发布 2026-08-19 · 10,999 次盲测 · $12.00/分钟 |
+| **#9** | — | [MiniMax H3 (768p)](https://artificialanalysis.ai/video/model-families/minimax-hailuo) | MiniMax | **1162** | 发布 2026-07-30 · 11,139 次盲测 · $4.80/分钟 · 开放权重 |
+| **#10** | — | [Hyperflow H3](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Video Rebirth | **1157** | 发布 2026-09-17 · 7,734 次盲测 · $9.00/分钟 · 开放权重 |
+| **#11** | — | [Dreamina Seedance 2.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1152** | 发布 2026-07-31 · 11,037 次盲测 · $34.12/分钟 |
+| **#12** | — | [FLUX 3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1150** | 发布 2026-10-19 · 7,465 次盲测 · $8.70/分钟 |
+| **#13** | — | [Gemini Omni Flash 1.2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **1149** | 发布 2026-11-05 · 8,553 次盲测 · $6.26/分钟 |
+| **#14** | — | [MAGI-2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sand.ai | **1149** | 发布 2026-11-24 · 7,265 次盲测 · $4.80/分钟 |
+| **#15** | — | [MiniMax H3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1149** | 发布 2026-08-26 · 7,420 次盲测 · $9.60/分钟 |
+| **#16** | — | [HeyGen Video 1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | HeyGen | **1146** | 发布 2026-10-13 · 10,097 次盲测 · $2.40/分钟 |
+| **#17** | — | [Kling 4.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1143** | 发布 2026-10-15 · 5,722 次盲测 · $12.60/分钟 |
+| **#18** | — | [Dreamina Seedance 2.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1136** | 发布 2026-03-18 · 10,115 次盲测 · $22.45/分钟 |
+| **#19** | — | [FLUX 3](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Black Forest Labs | **1135** | 发布 2026-07-23 · 10,089 次盲测 · $14.40/分钟 |
+| **#20** | — | [SkyReels V4](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Skywork AI | **1134** | 发布 2026-03-18 · 8,423 次盲测 · $21.00/分钟 |
+| **#21** | — | [P-Video-2-Pro](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Pruna AI | **1124** | 发布 2026-09-17 · 6,960 次盲测 · $5.70/分钟 |
+| **#22** | — | [Gemini Omni Flash 1.1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **1119** | 发布 2026-08-28 · 11,441 次盲测 · $9.12/分钟 |
+| **#23** | — | [Pika H3 Flex](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Pika Art | **1119** | 发布 2026-10-29 · 8,034 次盲测 · $2.10/分钟 · 开放权重 |
+| **#24** | — | [Dreamina Seedance 2.5 Flash (720p)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1117** | 发布 2026-11-12 · 5,074 次盲测 · $9.00/分钟 |
+| **#25** | — | [Vivix W1.2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Vivix | **1109** | 发布 2026-11-28 · 4,444 次盲测 · $0.90/分钟 |
+| **#26** | — | [FLUX 3.1 (Quality)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Black Forest Labs | **1097** | 发布 2026-12-09 · 3,878 次盲测 · $13.20/分钟 |
+| **#27** | — | [Agnes-Video-2.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sapiens AI | **1068** | 发布 2026-08-22 · 8,920 次盲测 · $2.40/分钟 |
+| **#28** | — | [Grok Imagine Video 1.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | SpaceXAI | **1049** | 发布 2026-05-30 · 8,976 次盲测 · $15.00/分钟 |
+| **#29** | — | [HappyHorse-1.1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba-ATH | **1044** | 发布 2026-06-22 · 10,433 次盲测 · $10.80/分钟 |
+| **#30** | — | [PixVerse V6 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **1043** | 发布 2026-10-22 · 5,283 次盲测 · $7.47/分钟 |
+| **#31** | — | [Wan2.7-260612](https://artificialanalysis.ai/video/model-families/wan) | Alibaba | **1031** | 发布 2026-06-12 · 9,650 次盲测 · $9.00/分钟 |
+| **#32** | — | [HappyHorse-1.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Alibaba-ATH | **1029** | 发布 2026-04-07 · 8,802 次盲测 · $14.40/分钟 |
+| **#33** | — | [Kling 3.0 Omni 1080p (Pro)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1012** | 发布 2026-02-04 · 8,553 次盲测 · $8.40/分钟 |
+| **#34** | — | [Kling 3.0 1080p (Pro)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1000** | 发布 2026-02-04 · 9,739 次盲测 · $10.08/分钟 |
+| **#35** | — | [Grok Imagine Video 1.5 Lite](https://artificialanalysis.ai/video/leaderboard/text-to-video) | SpaceXAI | **987** | 发布 2026-08-26 · 11,214 次盲测 · $8.40/分钟 |
+| **#36** | — | [PixVerse V6](https://artificialanalysis.ai/video/leaderboard/text-to-video) | PixVerse | **973** | 发布 2026-03-23 · 5,456 次盲测 · $6.13/分钟 |
+| **#37** | — | [Veo 3.1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **962** | 发布 2026-01-30 · 8,248 次盲测 · $24.00/分钟 |
+| **#38** | — | [Veo 3.1 Fast](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **950** | 发布 2026-01-30 · 9,171 次盲测 · $7.20/分钟 |
+| **#39** | — | [Veo 3.1 Lite](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **950** | 发布 2026-03-31 · 8,138 次盲测 · $4.80/分钟 |
+| **#40** | — | [LTX-2.5 Fast](https://artificialanalysis.ai/video/model-families/ltx) | Lightricks | **933** | 发布 2026-08-11 · 8,066 次盲测 · $7.80/分钟 · 开放权重 |
+| **#41** | — | [LTX-2.5 Pro](https://artificialanalysis.ai/video/model-families/ltx) | Lightricks | **931** | 发布 2026-08-11 · 7,915 次盲测 · $10.20/分钟 · 开放权重 |
+| **#42** | — | [Runway Gen-4.5 (720p)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Runway | **910** | 发布 2025-12-01 · 6,285 次盲测 · $7.20/分钟 |
+| **#43** | — | [Vidu Q3 Pro](https://artificialanalysis.ai/video/model-families/vidu) | Vidu | **928** | 发布 2026-01-30 · 8,871 次盲测 · $7.20/分钟 |
+| **#44** | — | [Vidu Q3 Turbo](https://artificialanalysis.ai/video/model-families/vidu) | Vidu | **900** | 发布 2026-02-09 · 8,453 次盲测 · $3.90/分钟 |
+| **#45** | — | [Kling O1 Pro (January)](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **888** | 发布 2026-01-13 · 6,277 次盲测 · $6.72/分钟 |
 
 ### 统计口径
 
@@ -63,6 +63,7 @@
 
 ## 历史期数归档
 
+- [2026-12-26 TOP45](../archives/video-models/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-26)
 - [2026-12-25 TOP45](../archives/video-models/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-25)
 - [2026-12-23 TOP45](../archives/video-models/2026-12-23.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-23)
 - [2026-12-22 TOP45](../archives/video-models/2026-12-22.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-22)
