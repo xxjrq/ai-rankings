@@ -11,16 +11,16 @@
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 累计下载量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **4,930,457** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,930,457 次。 |
-| **#2** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **2,273,176** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,273,176 次。 |
-| **#3** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **2,065,444** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,065,444 次。 |
-| **#4** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **2,042,528** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,042,528 次。 |
-| **#5** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **1,937,451** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,937,451 次。 |
-| **#6** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **1,798,991** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,798,991 次。 |
-| **#7** | — | [grill-me](https://aimmme.com/project/skill-grill-me) | mattpocock/skills | **1,774,230** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,774,230 次。 |
-| **#8** | — | [grill-with-docs](https://aimmme.com/project/skill-grill-with-docs) | mattpocock/skills | **1,500,369** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,500,369 次。 |
-| **#9** | — | [improve-codebase-architecture](https://aimmme.com/project/skill-improve-codebase-architecture) | mattpocock/skills | **1,421,226** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,421,226 次。 |
-| **#10** | — | [tdd](https://aimmme.com/project/skill-tdd) | mattpocock/skills | **1,400,262** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,400,262 次。 |
+| **#1** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **4,930,848** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,930,848 次。 |
+| **#2** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **2,273,330** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,273,330 次。 |
+| **#3** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **2,066,137** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,066,137 次。 |
+| **#4** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **2,043,234** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,043,234 次。 |
+| **#5** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **1,938,119** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,938,119 次。 |
+| **#6** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **1,799,650** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,799,650 次。 |
+| **#7** | — | [grill-me](https://aimmme.com/project/skill-grill-me) | mattpocock/skills | **1,774,520** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,774,520 次。 |
+| **#8** | — | [grill-with-docs](https://aimmme.com/project/skill-grill-with-docs) | mattpocock/skills | **1,500,559** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,500,559 次。 |
+| **#9** | — | [improve-codebase-architecture](https://aimmme.com/project/skill-improve-codebase-architecture) | mattpocock/skills | **1,421,413** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,421,413 次。 |
+| **#10** | — | [tdd](https://aimmme.com/project/skill-tdd) | mattpocock/skills | **1,400,424** | 来自 mattpocock/skills 的 Agent Skill，累计安装 1,400,424 次。 |
 
 ### 统计口径
 
