@@ -3,11 +3,11 @@
 > 开放权重模型综合智能指数排行，私有化部署选型必看
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-12-27 TOP22（采集日期：2026-12-27）
+- **最新期数**：2026-12-28 TOP22（采集日期：2026-12-28）
 - **数据来源**：Artificial Analysis (Open Weights)（https://artificialanalysis.ai/leaderboards/models）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/open-weight-llm](https://aimmme.com/rankings/open-weight-llm)
 
-## 最新榜单（2026-12-27）
+## 最新榜单（2026-12-28）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@
 
 ## 历史期数归档
 
+- [2026-12-28 TOP22](../archives/open-weight-llm/2026-12-28.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-28)
 - [2026-12-27 TOP22](../archives/open-weight-llm/2026-12-27.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-27)
 - [2026-12-26 TOP22](../archives/open-weight-llm/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-26)
 - [2026-12-25 TOP21](../archives/open-weight-llm/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-25)

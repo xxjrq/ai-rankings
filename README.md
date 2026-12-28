@@ -1,6 +1,6 @@
 # AIme 榜单 · 开源与大模型排行榜（AIme Rankings）
 
-[![GitHub Pages 在线榜单](https://img.shields.io/badge/GitHub%20Pages%20在线榜单-AIme%20榜单-F59E0B?style=flat-square)](https://xxjrq.github.io/ai-rankings/) [![在线交互版](https://img.shields.io/badge/在线交互版-aimmme.com%2Frankings-2563EB?style=flat-square)](https://aimmme.com/rankings) [![榜单数量](https://img.shields.io/badge/核验榜单-22%20个-0F172A?style=flat-square)](https://aimmme.com/rankings) [![开源项目](https://img.shields.io/badge/上榜开源项目-185%20个-10B981?style=flat-square)](https://aimmme.com/projects) [![最近更新](https://img.shields.io/badge/最近更新-2026--12--27-6366F1?style=flat-square)](https://aimmme.com/rankings)
+[![GitHub Pages 在线榜单](https://img.shields.io/badge/GitHub%20Pages%20在线榜单-AIme%20榜单-F59E0B?style=flat-square)](https://xxjrq.github.io/ai-rankings/) [![在线交互版](https://img.shields.io/badge/在线交互版-aimmme.com%2Frankings-2563EB?style=flat-square)](https://aimmme.com/rankings) [![榜单数量](https://img.shields.io/badge/核验榜单-22%20个-0F172A?style=flat-square)](https://aimmme.com/rankings) [![开源项目](https://img.shields.io/badge/上榜开源项目-188%20个-10B981?style=flat-square)](https://aimmme.com/projects) [![最近更新](https://img.shields.io/badge/最近更新-2026--12--28-6366F1?style=flat-square)](https://aimmme.com/rankings)
 
 持续追踪 **GitHub 本周热门开源、Codex/Agent Skills 安装榜、全球综合大模型、国产大模型、AI 视频/图像大模型、编程 Agent 模型、OpenRouter API 调用量与全球 AI 公司实力榜**。
 
@@ -15,45 +15,45 @@
 
 ## 一、核心爆款榜单速览（TOP 10）
 
-### GitHub 本周热门开源项目 TOP10（2026-12-27）
+### GitHub 本周热门开源项目 TOP10（2026-12-28）
 
 GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | 🆕 NEW | [google/GNM](https://aimmme.com/project/google-gnm) | google | **+7,764** | Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
-| **#2** | ↓1 | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+8,807** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
-| **#3** | — | [kalil0321/reverse-api-engineer](https://aimmme.com/project/kalil0321-reverse-api-engineer) | kalil0321 | **+6,164** | Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
-| **#4** | ↓2 | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+2,021** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
-| **#5** | ↓1 | [fastrepl/anarlog](https://aimmme.com/project/fastrepl-anarlog) | fastrepl | **+3,827** | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
-| **#6** | — | [NVIDIA/garak](https://aimmme.com/project/nvidia-garak) | NVIDIA | **+2,811** | Star NVIDIA / garak the LLM vulnerability scanner |
-| **#7** | — | [HKUDS/Vibe-Trading](https://aimmme.com/project/hkuds-vibe-trading) | HKUDS | **+3,586** | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
-| **#8** | — | [sickn33/agentic-awesome-skills](https://aimmme.com/project/sickn33-agentic-awesome-skills) | sickn33 | **+3,392** | Sponsor Star sickn33 / agentic-awesome-skills 3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| **#9** | 🆕 NEW | [Thysrael/Horizon](https://aimmme.com/project/thysrael-horizon) | Thysrael | **+2,691** | Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. \| 用 AI 构建你专属的新闻雷达 |
-| **#10** | — | [immich-app/immich](https://aimmme.com/project/immich-app-immich) | immich-app | **+2,331** | Star immich-app / immich High performance self-hosted photo and video management solution. |
+| **#1** | — | [google/GNM](https://aimmme.com/project/google-gnm) | google | **+6,797** | Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| **#2** | 🆕 NEW | [openhackai/OpenHack](https://aimmme.com/project/openhackai-openhack) | openhackai | **+3,707** | Star openhackai / OpenHack The #1 Open Source Pentest Harness |
+| **#3** | ↓1 | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+8,024** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
+| **#4** | ↑5 | [Thysrael/Horizon](https://aimmme.com/project/thysrael-horizon) | Thysrael | **+4,365** | Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. \| 用 AI 构建你专属的新闻雷达 |
+| **#5** | ↓1 | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+2,004** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
+| **#6** | ↓3 | [kalil0321/reverse-api-engineer](https://aimmme.com/project/kalil0321-reverse-api-engineer) | kalil0321 | **+7,331** | Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| **#7** | ↓2 | [fastrepl/anarlog](https://aimmme.com/project/fastrepl-anarlog) | fastrepl | **+3,474** | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
+| **#8** | — | [sickn33/agentic-awesome-skills](https://aimmme.com/project/sickn33-agentic-awesome-skills) | sickn33 | **+2,930** | Sponsor Star sickn33 / agentic-awesome-skills 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| **#9** | ↓2 | [HKUDS/Vibe-Trading](https://aimmme.com/project/hkuds-vibe-trading) | HKUDS | **+3,217** | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
+| **#10** | 🆕 NEW | [mlflow/mlflow](https://aimmme.com/project/mlflow-mlflow) | mlflow | **+1,320** | Star mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly) · [Markdown 全表](rankings/github-weekly.md)
 
-### Codex / Agent Skill 周安装榜（2026-12-27）
+### Codex / Agent Skill 周安装榜（2026-12-28）
 
 skills.sh 生态开发者每周真实安装量 TOP10，附一键安装命令
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 周安装量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **140,150** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,267,119 次。 |
-| **#2** | — | [find-skills](https://aimmme.com/project/skill-find-skills) | vercel-labs/skills | **87,889** | 来自 vercel-labs/skills 的 Agent Skill，累计安装 4,926,349 次。 |
-| **#3** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **72,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,032,874 次。 |
-| **#4** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **70,543** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,055,816 次。 |
-| **#5** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **69,057** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,928,068 次。 |
-| **#6** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **67,596** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,789,907 次。 |
-| **#7** | — | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **64,154** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 547,907 次。 |
-| **#8** | — | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **64,015** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 541,921 次。 |
-| **#9** | — | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **54,679** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,173,543 次。 |
-| **#10** | — | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **50,384** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 666,266 次。 |
+| **#1** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **105,512** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,273,176 次。 |
+| **#2** | ↑1 | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **68,024** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,042,528 次。 |
+| **#3** | ↑1 | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **66,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,065,444 次。 |
+| **#4** | ↑1 | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **65,466** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,937,451 次。 |
+| **#5** | ↑1 | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **64,049** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,798,991 次。 |
+| **#6** | ↑2 | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **60,391** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 550,527 次。 |
+| **#7** | — | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **60,116** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 556,434 次。 |
+| **#8** | ↑1 | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **48,756** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,181,552 次。 |
+| **#9** | 🆕 NEW | [remotion-render](https://aimmme.com/project/skill-remotion-render) | remotion-dev/skills | **45,524** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 677,862 次。 |
+| **#10** | — | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **45,436** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 673,876 次。 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/codex-skills-weekly](https://aimmme.com/rankings/codex-skills-weekly) · [Markdown 全表](rankings/codex-skills-weekly.md)
 
-### 全球 AI 大模型综合智能排行榜（2026-12-27）
+### 全球 AI 大模型综合智能排行榜（2026-12-28）
 
 Artificial Analysis 综合智能指数追踪与往期升降对比
 
@@ -110,7 +110,7 @@ Kimi、DeepSeek、GLM、Qwen、MiniMax 等国产头部模型月度对局榜
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/video-models](https://aimmme.com/rankings/video-models) · [Markdown 全表](rankings/video-models.md)
 
-### AI 编程与 Agent 模型能力榜（2026-12-27）
+### AI 编程与 Agent 模型能力榜（2026-12-28）
 
 Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
@@ -156,22 +156,22 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
 全球综合智能、国产大模型、视频生成、文生图、开源模型、推理速度与性价比全维榜
 
-- [全球 AI 大模型综合智能排行榜](rankings/global-llm.md)（2026-12-27 · 15 期快照）— [在线交互版](https://aimmme.com/rankings/global-llm)
+- [全球 AI 大模型综合智能排行榜](rankings/global-llm.md)（2026-12-28 · 16 期快照）— [在线交互版](https://aimmme.com/rankings/global-llm)
 - [国产大模型综合实力排行榜](rankings/domestic-llm.md)（2026-12-17 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/domestic-llm)
 - [AI 视频生成大模型排行榜](rankings/video-models.md)（2026-12-26 · 7 期快照）— [在线交互版](https://aimmme.com/rankings/video-models)
 - [AI 图生视频能力榜](rankings/image-to-video.md)（2026-12-25 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/image-to-video)
 - [AI 文生图大模型排行榜](rankings/image-models.md)（2026-12-25 · 6 期快照）— [在线交互版](https://aimmme.com/rankings/image-models)
-- [全球开源大模型智能排行榜](rankings/open-weight-llm.md)（2026-12-27 · 12 期快照）— [在线交互版](https://aimmme.com/rankings/open-weight-llm)
-- [大模型推理输出速度排行榜](rankings/llm-speed.md)（2026-12-27 · 12 期快照）— [在线交互版](https://aimmme.com/rankings/llm-speed)
+- [全球开源大模型智能排行榜](rankings/open-weight-llm.md)（2026-12-28 · 13 期快照）— [在线交互版](https://aimmme.com/rankings/open-weight-llm)
+- [大模型推理输出速度排行榜](rankings/llm-speed.md)（2026-12-28 · 13 期快照）— [在线交互版](https://aimmme.com/rankings/llm-speed)
 - [大模型综合性价比排行榜](rankings/llm-value.md)（2026-12-26 · 11 期快照）— [在线交互版](https://aimmme.com/rankings/llm-value)
 
 ### 编程与 Agent 生态
 
 编程代理基准、Codex/Claude Skills 安装榜、Agent 框架与联网搜索开源工具
 
-- [AI 编程与 Agent 模型能力榜](rankings/coding-agent-models.md)（2026-12-27 · 11 期快照）— [在线交互版](https://aimmme.com/rankings/coding-agent-models)
-- [Codex / Agent Skill 周安装榜](rankings/codex-skills-weekly.md)（2026-12-27 · 11 期快照）— [在线交互版](https://aimmme.com/rankings/codex-skills-weekly)
-- [Agent Skill 累计下载总榜 TOP10](rankings/skills-all-time.md)（2026-12-27 · 18 期快照）— [在线交互版](https://aimmme.com/rankings/skills-all-time)
+- [AI 编程与 Agent 模型能力榜](rankings/coding-agent-models.md)（2026-12-28 · 12 期快照）— [在线交互版](https://aimmme.com/rankings/coding-agent-models)
+- [Codex / Agent Skill 周安装榜](rankings/codex-skills-weekly.md)（2026-12-28 · 12 期快照）— [在线交互版](https://aimmme.com/rankings/codex-skills-weekly)
+- [Agent Skill 累计下载总榜 TOP10](rankings/skills-all-time.md)（2026-12-28 · 19 期快照）— [在线交互版](https://aimmme.com/rankings/skills-all-time)
 - [AI Agent 开发框架使用率榜](rankings/ai-agent-frameworks.md)（2026-09-13 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-agent-frameworks)
 - [AI Agent 联网搜索开源工具榜](rankings/ai-agent-search.md)（2026-10-04 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-agent-search)
 - [AI 页面与 UI 设计十大 Skill 榜](rankings/ai-design-skills.md)（2026-09-02 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-design-skills)
@@ -181,16 +181,16 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 OpenRouter 真实 API 调用量、全球 AI 研发机构实力榜与国内 AI App 月活
 
 - [全球 AI 模型公司实力榜](rankings/ai-companies.md)（2026-12-26 · 9 期快照）— [在线交互版](https://aimmme.com/rankings/ai-companies)
-- [全球大模型 API 调用量周榜](rankings/llm-usage-openrouter.md)（2026-12-26 · 9 期快照）— [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter)
+- [全球大模型 API 调用量周榜](rankings/llm-usage-openrouter.md)（2026-12-27 · 10 期快照）— [在线交互版](https://aimmme.com/rankings/llm-usage-openrouter)
 - [国内 AI 原生 App 月活榜 TOP10](rankings/ai-apps-china.md)（2026-07-14 · 1 期快照）— [在线交互版](https://aimmme.com/rankings/ai-apps-china)
 
 ### GitHub 开源热榜
 
 GitHub 每周热门飙升项目、累计 Star 总榜与月度增长榜
 
-- [GitHub 本周热门开源项目 TOP10](rankings/github-weekly.md)（2026-12-27 · 20 期快照）— [在线交互版](https://aimmme.com/rankings/github-weekly)
-- [GitHub 累计 Star 总榜 TOP10](rankings/github-star-total.md)（2026-12-27 · 15 期快照）— [在线交互版](https://aimmme.com/rankings/github-star-total)
-- [GitHub 月度新增 Star 飙升榜 TOP10](rankings/github-monthly-growth.md)（2026-12-27 · 15 期快照）— [在线交互版](https://aimmme.com/rankings/github-monthly-growth)
+- [GitHub 本周热门开源项目 TOP10](rankings/github-weekly.md)（2026-12-28 · 21 期快照）— [在线交互版](https://aimmme.com/rankings/github-weekly)
+- [GitHub 累计 Star 总榜 TOP10](rankings/github-star-total.md)（2026-12-28 · 16 期快照）— [在线交互版](https://aimmme.com/rankings/github-star-total)
+- [GitHub 月度新增 Star 飙升榜 TOP10](rankings/github-monthly-growth.md)（2026-12-28 · 16 期快照）— [在线交互版](https://aimmme.com/rankings/github-monthly-growth)
 
 ### 开发者技术趋势
 

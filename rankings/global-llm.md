@@ -3,11 +3,11 @@
 > Artificial Analysis 综合智能指数追踪与往期升降对比
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-12-27 TOP44（采集日期：2026-12-27）
+- **最新期数**：2026-12-28 TOP44（采集日期：2026-12-28）
 - **数据来源**：Artificial Analysis（https://artificialanalysis.ai/leaderboards/models , https://artificialanalysis.ai/methodology/intelligence-benchmarking）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm)
 
-## 最新榜单（2026-12-27）
+## 最新榜单（2026-12-28）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 综合智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
@@ -62,6 +62,7 @@
 
 ## 历史期数归档
 
+- [2026-12-28 TOP44](../archives/global-llm/2026-12-28.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-12-28)
 - [2026-12-27 TOP44](../archives/global-llm/2026-12-27.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-12-27)
 - [2026-12-26 TOP44](../archives/global-llm/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-12-26)
 - [2026-12-25 TOP43](../archives/global-llm/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/global-llm/2026-12-25)

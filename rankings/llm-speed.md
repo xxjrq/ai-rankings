@@ -3,11 +3,11 @@
 > 主流 API 与加速芯片输出吞吐量排行（Tokens/s）
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-12-27 TOP65（采集日期：2026-12-27）
+- **最新期数**：2026-12-28 TOP65（采集日期：2026-12-28）
 - **数据来源**：Artificial Analysis Speed（https://artificialanalysis.ai/leaderboards/models）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/llm-speed](https://aimmme.com/rankings/llm-speed)
 
-## 最新榜单（2026-12-27）
+## 最新榜单（2026-12-28）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 输出速度 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
@@ -83,6 +83,7 @@
 
 ## 历史期数归档
 
+- [2026-12-28 TOP65](../archives/llm-speed/2026-12-28.md) · [在线交互版](https://aimmme.com/rankings/llm-speed/2026-12-28)
 - [2026-12-27 TOP65](../archives/llm-speed/2026-12-27.md) · [在线交互版](https://aimmme.com/rankings/llm-speed/2026-12-27)
 - [2026-12-26 TOP65](../archives/llm-speed/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/llm-speed/2026-12-26)
 - [2026-12-25 TOP65](../archives/llm-speed/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/llm-speed/2026-12-25)
