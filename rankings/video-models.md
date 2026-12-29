@@ -3,11 +3,11 @@
 > 全球文生视频 / 图生视频模型盲测 Elo 竞技场榜单
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-12-26 TOP45（采集日期：2026-12-26）
+- **最新期数**：2026-12-29 TOP45（采集日期：2026-12-29）
 - **数据来源**：Artificial Analysis Video Arena (T2V)（https://artificialanalysis.ai/video/leaderboard/text-to-video）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/video-models](https://aimmme.com/rankings/video-models)
 
-## 最新榜单（2026-12-26）
+## 最新榜单（2026-12-29）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Elo 盲测分 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@
 | **#11** | — | [Dreamina Seedance 2.5](https://artificialanalysis.ai/video/leaderboard/text-to-video) | ByteDance Seed | **1152** | 发布 2026-07-31 · 11,037 次盲测 · $34.12/分钟 |
 | **#12** | — | [FLUX 3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1150** | 发布 2026-10-19 · 7,465 次盲测 · $8.70/分钟 |
 | **#13** | — | [Gemini Omni Flash 1.2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Google | **1149** | 发布 2026-11-05 · 8,553 次盲测 · $6.26/分钟 |
-| **#14** | — | [MAGI-2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sand.ai | **1149** | 发布 2026-11-24 · 7,265 次盲测 · $4.80/分钟 |
+| **#14** | — | [MAGI-2](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Sand.ai | **1149** | 发布 2026-11-24 · 7,265 次盲测 · $4.80/分钟 · 开放权重 |
 | **#15** | — | [MiniMax H3 Max](https://artificialanalysis.ai/video/leaderboard/text-to-video) | Fal | **1149** | 发布 2026-08-26 · 7,420 次盲测 · $9.60/分钟 |
 | **#16** | — | [HeyGen Video 1](https://artificialanalysis.ai/video/leaderboard/text-to-video) | HeyGen | **1146** | 发布 2026-10-13 · 10,097 次盲测 · $2.40/分钟 |
 | **#17** | — | [Kling 4.0](https://artificialanalysis.ai/video/leaderboard/text-to-video) | KlingAI | **1143** | 发布 2026-10-15 · 5,722 次盲测 · $12.60/分钟 |
@@ -63,6 +63,7 @@
 
 ## 历史期数归档
 
+- [2026-12-29 TOP45](../archives/video-models/2026-12-29.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-29)
 - [2026-12-26 TOP45](../archives/video-models/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-26)
 - [2026-12-25 TOP45](../archives/video-models/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-25)
 - [2026-12-23 TOP45](../archives/video-models/2026-12-23.md) · [在线交互版](https://aimmme.com/rankings/video-models/2026-12-23)

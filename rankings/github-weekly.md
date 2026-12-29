@@ -3,24 +3,24 @@
 > GitHub Trending Weekly 官方实时热榜中文拆解，附历史升降
 
 - **所属领域**：GitHub 开源热榜
-- **最新期数**：2026-12-28 周榜（采集日期：2026-12-28）
+- **最新期数**：2026-12-29 周榜（采集日期：2026-12-29）
 - **数据来源**：GitHub Trending Weekly（https://github.com/trending?since=weekly）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/github-weekly](https://aimmme.com/rankings/github-weekly)
 
-## 最新榜单（2026-12-28）
+## 最新榜单（2026-12-29）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 本周新增 Star | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [google/GNM](https://aimmme.com/project/google-gnm) | google | **+6,797** | Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
-| **#2** | 🆕 NEW | [openhackai/OpenHack](https://aimmme.com/project/openhackai-openhack) | openhackai | **+3,707** | Star openhackai / OpenHack The #1 Open Source Pentest Harness |
-| **#3** | ↓1 | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+8,024** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
-| **#4** | ↑5 | [Thysrael/Horizon](https://aimmme.com/project/thysrael-horizon) | Thysrael | **+4,365** | Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. \| 用 AI 构建你专属的新闻雷达 |
-| **#5** | ↓1 | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+2,004** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
-| **#6** | ↓3 | [kalil0321/reverse-api-engineer](https://aimmme.com/project/kalil0321-reverse-api-engineer) | kalil0321 | **+7,331** | Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
-| **#7** | ↓2 | [fastrepl/anarlog](https://aimmme.com/project/fastrepl-anarlog) | fastrepl | **+3,474** | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
-| **#8** | — | [sickn33/agentic-awesome-skills](https://aimmme.com/project/sickn33-agentic-awesome-skills) | sickn33 | **+2,930** | Sponsor Star sickn33 / agentic-awesome-skills 4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
-| **#9** | ↓2 | [HKUDS/Vibe-Trading](https://aimmme.com/project/hkuds-vibe-trading) | HKUDS | **+3,217** | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
-| **#10** | 🆕 NEW | [mlflow/mlflow](https://aimmme.com/project/mlflow-mlflow) | mlflow | **+1,320** | Star mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
+| **#1** | ↑3 | [Thysrael/Horizon](https://aimmme.com/project/thysrael-horizon) | Thysrael | **+6,163** | Star Thysrael / Horizon 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. \| 用 AI 构建你专属的新闻雷达 |
+| **#2** | ↓1 | [google/GNM](https://aimmme.com/project/google-gnm) | google | **+5,340** | Star google / GNM An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| **#3** | ↑3 | [kalil0321/reverse-api-engineer](https://aimmme.com/project/kalil0321-reverse-api-engineer) | kalil0321 | **+7,825** | Star kalil0321 / reverse-api-engineer Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| **#4** | ↓1 | [Leonxlnx/cinetic](https://aimmme.com/project/leonxlnx-cinetic) | Leonxlnx | **+6,968** | Sponsor Star Leonxlnx / cinetic Cinematic launch films and motion design from code, directed by your coding agent. |
+| **#5** | — | [deepseek-ai/3FS](https://aimmme.com/project/deepseek-ai-3fs) | deepseek-ai | **+1,672** | Star deepseek-ai / 3FS A high-performance distributed file system designed to address the challenges of AI training and inference workloads. |
+| **#6** | ↓4 | [openhackai/OpenHack](https://aimmme.com/project/openhackai-openhack) | openhackai | **+2,828** | Star openhackai / OpenHack The #1 Open Source Pentest Harness |
+| **#7** | — | [fastrepl/anarlog](https://aimmme.com/project/fastrepl-anarlog) | fastrepl | **+2,923** | Sponsor Star fastrepl / anarlog Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola. |
+| **#8** | ↑1 | [HKUDS/Vibe-Trading](https://aimmme.com/project/hkuds-vibe-trading) | HKUDS | **+3,228** | Star HKUDS / Vibe-Trading "Vibe-Trading: Your Personal Trading Agent" |
+| **#9** | 🆕 NEW | [hacksider/Deep-Live-Cam](https://aimmme.com/project/hacksider-deep-live-cam) | hacksider | **+2,978** | Sponsor Star hacksider / Deep-Live-Cam real time face swap and one-click video deepfake with only a single image |
+| **#10** | — | [mlflow/mlflow](https://aimmme.com/project/mlflow-mlflow) | mlflow | **+1,426** | Star mlflow / mlflow The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-29 周榜](../archives/github-weekly/2026-12-29.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-29)
 - [2026-12-28 周榜](../archives/github-weekly/2026-12-28.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-28)
 - [2026-12-27 周榜](../archives/github-weekly/2026-12-27.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-27)
 - [2026-12-26 周榜](../archives/github-weekly/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/github-weekly/2026-12-26)
