@@ -59,16 +59,16 @@ Artificial Analysis 综合智能指数追踪与往期升降对比
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 综合智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **65** | 123 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
+| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **65** | 124 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
 | **#2** | — | [Claude Fable 5.2](https://aimmme.com/models/claude-fable-5-2) | Anthropic | **62** | 109 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
 | **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **61** | 56 tok/s · 编程 66% · $8/$40 per 1M · 1M 上下文 |
-| **#4** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **59** | 112 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#4** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **59** | 114 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
 | **#5** | — | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **59** | 169 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
-| **#6** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **55** | 74 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
-| **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **55** | 216 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#6** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **55** | 75 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
+| **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **55** | 218 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
 | **#8** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **54** | 83 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
-| **#9** | — | [Gemini 4 Hydrogen](https://aimmme.com/models/gemini-4-hydrogen) | Google | **51** | 180 tok/s · 编程 56% · $1.5/$7.5 per 1M · 1M 上下文 |
-| **#10** | — | [GPT-6.1 Terra](https://aimmme.com/models/gpt-6-1-terra) | OpenAI | **47** | 74 tok/s · 编程 57% · $1/$5 per 1M · 1M 上下文 |
+| **#9** | — | [Gemini 4 Hydrogen](https://aimmme.com/models/gemini-4-hydrogen) | Google | **51** | 181 tok/s · 编程 56% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#10** | — | [GPT-6.1 Terra](https://aimmme.com/models/gpt-6-1-terra) | OpenAI | **47** | 75 tok/s · 编程 57% · $1/$5 per 1M · 1M 上下文 |
 
 > 📊 **查看完整交互版（历史升降 / 多维筛选 / 双项对比 / 往期快照）**：[aimmme.com/rankings/global-llm](https://aimmme.com/rankings/global-llm) · [Markdown 全表](rankings/global-llm.md)
 
@@ -116,13 +116,13 @@ Terminal-Bench 4.0 真实工程与命令行代理能力排行 TOP30
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Terminal-Bench | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **73.7%** | 123 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
+| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **73.7%** | 124 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
 | **#2** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Kimi | **67.2%** | 35 tok/s · 编程 69% · $2/$10 per 1M · 1M 上下文 |
-| **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **66.7%** | 53 tok/s · 编程 67% · $8/$40 per 1M · 1M 上下文 |
-| **#4** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **65.2%** | 74 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
-| **#5** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 112 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **66.7%** | 52 tok/s · 编程 67% · $8/$40 per 1M · 1M 上下文 |
+| **#4** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **65.2%** | 75 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
+| **#5** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 114 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
 | **#6** | — | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **62.6%** | 169 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
-| **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **62.1%** | 216 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **62.1%** | 218 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
 | **#8** | — | [Claude Fable 5.2](https://aimmme.com/models/claude-fable-5-2) | Anthropic | **61.6%** | 108 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
 | **#9** | — | [Ling 3.3 Flash](https://aimmme.com/models/ling-3-3-flash) | InclusionAI | **61.1%** | 编程 61% · 1.0M 上下文 |
 | **#10** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **60.1%** | 83 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |

@@ -21,7 +21,7 @@
 | **#8** | ↓3 | [Hy4](https://aimmme.com/models/tencent-hy4) | Tencent | **79.5%** | 全球 #31 · 发布：2026-11-04 |
 | **#9** | ↓2 | [DeepSeek-V4.1-Flash-1017](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **77.2%** | 全球 #38 · 发布：2026-10-17 |
 | **#10** | ↓2 | [Qwen3.8-Max-0902](https://aimmme.com/models/qwen3-8-max) | Qwen | **75.1%** | 全球 #40 · 发布：2026-09-02 |
-| **#11** | ↓1 | [Atria Dawn](https://suyoumo.github.io/llm-leaderboard/monthly/) | SH_AI_Lab | **73.9%** | 全球 #43 · 发布：2026-10-19 |
+| **#11** | ↓1 | [Atria Dawn](https://aimmme.com/models/atria-dawn) | SH_AI_Lab | **73.9%** | 全球 #43 · 发布：2026-10-19 |
 | **#12** | ↓3 | [Step 5](https://aimmme.com/models/step-5) | StepFun | **73.0%** | 全球 #45 · 发布：2026-11-20 |
 | **#13** | ↓2 | [MiMo-V2.6-Pro](https://suyoumo.github.io/llm-leaderboard/monthly/) | MiMo | **72.2%** | 全球 #46 · 发布：2026-09-22 |
 | **#14** | ↓2 | [Ling-3.1-Flash-1019](https://suyoumo.github.io/llm-leaderboard/monthly/) | InclusionAI | **71.8%** | 全球 #48 · 发布：2026-10-19 |
@@ -30,7 +30,7 @@
 | **#17** | ↓2 | [Kimi K3](https://suyoumo.github.io/llm-leaderboard/monthly/) | Moonshot | **69.9%** | 全球 #52 · 发布：2026-07-17 |
 | **#18** | ↓5 | [ERNIE 5.5 Flash Preview](https://aimmme.com/models/ernie-5-5-flash-preview) | Baidu | **69.2%** | 全球 #53 · 发布：2026-11-11 |
 | **#19** | ↓2 | [GLM-5.3](https://aimmme.com/models/glm-5-3-free) | Zhipu AI | **69.1%** | 全球 #54 · 发布：2026-08-14 |
-| **#20** | ↓4 | [Ling-3.2-Flash](https://suyoumo.github.io/llm-leaderboard/monthly/) | InclusionAI | **68.7%** | 全球 #55 |
+| **#20** | ↓4 | [Ling-3.2-Flash](https://aimmme.com/models/ling-3-2-flash) | InclusionAI | **68.7%** | 全球 #55 |
 | **#21** | — | [Naive-N0.5-Flash](https://suyoumo.github.io/llm-leaderboard/monthly/) | NaiveAI | **67.3%** | 全球 #58 · 发布：2026-09-27 |
 | **#22** | ↓2 | [MiniMax-M3.1-Flash](https://suyoumo.github.io/llm-leaderboard/monthly/) | MiniMax | **66.4%** | 全球 #59 · 发布：2026-10-19 |
 | **#23** | ↓4 | [Step 5 Preview](https://suyoumo.github.io/llm-leaderboard/monthly/) | StepFun | **66.2%** | 全球 #60 · 发布：2026-09-20 |

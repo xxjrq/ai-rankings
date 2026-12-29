@@ -11,46 +11,46 @@
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | Terminal-Bench | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **73.7%** | 123 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
+| **#1** | — | [Claude Opus 5.6](https://aimmme.com/models/claude-opus-5-6) | Anthropic | **73.7%** | 124 tok/s · 编程 74% · $4/$20 per 1M · 1M 上下文 |
 | **#2** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Kimi | **67.2%** | 35 tok/s · 编程 69% · $2/$10 per 1M · 1M 上下文 |
-| **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **66.7%** | 53 tok/s · 编程 67% · $8/$40 per 1M · 1M 上下文 |
-| **#4** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **65.2%** | 74 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
-| **#5** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 112 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
+| **#3** | — | [GPT-6.3 Astra](https://aimmme.com/models/gpt-6-3-astra) | OpenAI | **66.7%** | 52 tok/s · 编程 67% · $8/$40 per 1M · 1M 上下文 |
+| **#4** | — | [Gemini 4 Carbon](https://aimmme.com/models/gemini-4-carbon) | Google | **65.2%** | 75 tok/s · 编程 67% · $4/$20 per 1M · 1M 上下文 |
+| **#5** | — | [Gemini 4 Neon](https://aimmme.com/models/gemini-4-neon) | Google | **63.6%** | 114 tok/s · 编程 65% · $3/$15 per 1M · 1M 上下文 |
 | **#6** | — | [Claude Sonnet 5.6](https://aimmme.com/models/claude-sonnet-5-6) | Anthropic | **62.6%** | 169 tok/s · 编程 63% · $2/$10 per 1M · 1M 上下文 |
-| **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **62.1%** | 216 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#7** | — | [Gemini Helium](https://aimmme.com/models/gemini-helium) | Google | **62.1%** | 218 tok/s · 编程 62% · $1.5/$7.5 per 1M · 1M 上下文 |
 | **#8** | — | [Claude Fable 5.2](https://aimmme.com/models/claude-fable-5-2) | Anthropic | **61.6%** | 108 tok/s · 编程 62% · $8/$40 per 1M · 1M 上下文 |
 | **#9** | — | [Ling 3.3 Flash](https://aimmme.com/models/ling-3-3-flash) | InclusionAI | **61.1%** | 编程 61% · 1.0M 上下文 |
 | **#10** | — | [GPT-6.2 Sol](https://aimmme.com/models/gpt-6-2-sol) | OpenAI | **60.1%** | 83 tok/s · 编程 60% · $2/$10 per 1M · 1M 上下文 |
-| **#11** | — | [Kimi K3.2 Flash](https://aimmme.com/models/kimi-k3-2-flash) | Kimi | **58.6%** | 138 tok/s · 编程 59% · $0.3/$1.2 per 1M · 1.0M 上下文 |
-| **#12** | — | [MiniMax-M4](https://aimmme.com/models/minimax-m4) | MiniMax | **58.6%** | 74 tok/s · 编程 59% · $0.8/$3.1 per 1M · 1M 上下文 |
+| **#11** | — | [Kimi K3.2 Flash](https://aimmme.com/models/kimi-k3-2-flash) | Kimi | **58.6%** | 141 tok/s · 编程 59% · $0.3/$1.2 per 1M · 1.0M 上下文 |
+| **#12** | — | [MiniMax-M4](https://aimmme.com/models/minimax-m4) | MiniMax | **58.6%** | 75 tok/s · 编程 59% · $0.8/$3.1 per 1M · 1M 上下文 |
 | **#13** | — | [Muse Wonder Full](https://aimmme.com/models/muse-wonder-full) | Meta | **57.1%** | 编程 56% · 1M 上下文 |
-| **#14** | — | [Gemini 4 Argon](https://aimmme.com/models/gemini-4-argon) | Google | **57.1%** | 84 tok/s · 编程 58% · $4/$20 per 1M · 1M 上下文 |
-| **#15** | — | [GPT-6.1 Terra](https://aimmme.com/models/gpt-6-1-terra) | OpenAI | **55.6%** | 74 tok/s · 编程 57% · $1/$5 per 1M · 1M 上下文 |
-| **#16** | — | [DeepSeek V4.1 Flash 1214](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **55.6%** | 215 tok/s · 编程 56% · $0.3/$1.2 per 1M · 1M 上下文 |
-| **#17** | — | [Gemini 4 Hydrogen](https://aimmme.com/models/gemini-4-hydrogen) | Google | **54.0%** | 183 tok/s · 编程 56% · $1.5/$7.5 per 1M · 1M 上下文 |
-| **#18** | — | [Muse Ember 1.1](https://aimmme.com/models/muse-ember-1-1) | Meta | **54.0%** | 291 tok/s · 编程 54% · $0.07/$0.35 per 1M · 1.0M 上下文 |
-| **#19** | — | [Muse Wonder](https://aimmme.com/models/muse-wonder) | Meta | **52.0%** | 254 tok/s · 编程 54% · $4/$20 per 1M · 1.0M 上下文 |
-| **#20** | — | [Amazon Ergo](https://aimmme.com/models/amazon-ergo) | Amazon | **50.0%** | 323 tok/s · 编程 50% · $1/$3 per 1M · 1M 上下文 |
+| **#14** | — | [Gemini 4 Argon](https://aimmme.com/models/gemini-4-argon) | Google | **57.1%** | 85 tok/s · 编程 58% · $4/$20 per 1M · 1M 上下文 |
+| **#15** | — | [GPT-6.1 Terra](https://aimmme.com/models/gpt-6-1-terra) | OpenAI | **55.6%** | 75 tok/s · 编程 57% · $1/$5 per 1M · 1M 上下文 |
+| **#16** | — | [DeepSeek V4.1 Flash 1214](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **55.6%** | 216 tok/s · 编程 56% · $0.3/$1.2 per 1M · 1M 上下文 |
+| **#17** | — | [Gemini 4 Hydrogen](https://aimmme.com/models/gemini-4-hydrogen) | Google | **54.0%** | 191 tok/s · 编程 56% · $1.5/$7.5 per 1M · 1M 上下文 |
+| **#18** | — | [Muse Ember 1.1](https://aimmme.com/models/muse-ember-1-1) | Meta | **54.0%** | 294 tok/s · 编程 54% · $0.07/$0.35 per 1M · 1.0M 上下文 |
+| **#19** | — | [Muse Wonder](https://aimmme.com/models/muse-wonder) | Meta | **52.0%** | 256 tok/s · 编程 54% · $4/$20 per 1M · 1.0M 上下文 |
+| **#20** | — | [Amazon Ergo](https://aimmme.com/models/amazon-ergo) | Amazon | **50.0%** | 326 tok/s · 编程 50% · $1/$3 per 1M · 1M 上下文 |
 | **#21** | — | [Qwen4 Max](https://aimmme.com/models/qwen4-max) | Alibaba | **48.5%** | 85 tok/s · 编程 49% · $1.5/$4.5 per 1M · 984k 上下文 |
-| **#22** | — | [SubQ Savant 1.5](https://aimmme.com/models/subq-savant-1-5) | Subquadratic | **47.0%** | 139 tok/s · 编程 47% · $0.1/$0.5 per 1M · 4.2M 上下文 |
-| **#23** | — | [GLM-5.4](https://aimmme.com/models/glm-5-4) | Z.ai | **46.5%** | 108 tok/s · 编程 46% · $1.4/$4.4 per 1M · 1M 上下文 |
+| **#22** | — | [SubQ Savant 1.5](https://aimmme.com/models/subq-savant-1-5) | Subquadratic | **47.0%** | 140 tok/s · 编程 47% · $0.1/$0.5 per 1M · 4.2M 上下文 |
+| **#23** | — | [GLM-5.4](https://aimmme.com/models/glm-5-4) | Z.ai | **46.5%** | 109 tok/s · 编程 46% · $1.4/$4.4 per 1M · 1M 上下文 |
 | **#24** | — | [Step 5](https://aimmme.com/models/step-5) | StepFun | **45.5%** | 164 tok/s · 编程 45% · $1/$2.7 per 1M · 1M 上下文 |
-| **#25** | — | [Mistral 5 Flash](https://aimmme.com/models/mistral-5-0-flash) | Mistral | **44.4%** | 161 tok/s · 编程 44% · $0.21/$0.6 per 1M · 1M 上下文 |
-| **#26** | — | [Tencent Hy4](https://aimmme.com/models/tencent-hy4) | Tencent | **37.4%** | 92 tok/s · 编程 38% · $0.834/$2.501 per 1M · 1.0M 上下文 |
+| **#25** | — | [Mistral 5 Flash](https://aimmme.com/models/mistral-5-0-flash) | Mistral | **44.4%** | 163 tok/s · 编程 44% · $0.21/$0.6 per 1M · 1M 上下文 |
+| **#26** | — | [Tencent Hy4](https://aimmme.com/models/tencent-hy4) | Tencent | **37.4%** | 93 tok/s · 编程 38% · $0.834/$2.501 per 1M · 1.0M 上下文 |
 | **#27** | — | [Beam 2.0](https://artificialanalysis.ai/models/reflection-beam-2-0-pre-rl-checkpoint) | Reflection | **36.4%** | 编程 36% · 1.0M 上下文 |
-| **#28** | ↑1 | [Muse Glimmer 1.5](https://aimmme.com/models/muse-glimmer-1-5) | Meta | **34.8%** | 197 tok/s · 编程 35% · $0.3/$1.2 per 1M · 1.0M 上下文 |
+| **#28** | ↑1 | [Muse Glimmer 1.5](https://aimmme.com/models/muse-glimmer-1-5) | Meta | **34.8%** | 200 tok/s · 编程 35% · $0.3/$1.2 per 1M · 1.0M 上下文 |
 | **#29** | ↑1 | [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | Xiaomi | **34.8%** | 79 tok/s · 编程 36% · $0.435/$0.87 per 1M · 1M 上下文 |
-| **#30** | ↑1 | [Mistral 5 Nano](https://aimmme.com/models/mistral-5-nano) | Mistral | **33.8%** | 289 tok/s · 编程 34% · $0.105/$0.3 per 1M · 1M 上下文 |
-| **#31** | ↑1 | [Claude Haiku 5.5](https://aimmme.com/models/claude-haiku-5-5) | Anthropic | **32.8%** | 255 tok/s · 编程 34% · $0.1/$0.5 per 1M · 1M 上下文 |
+| **#30** | ↑1 | [Mistral 5 Nano](https://aimmme.com/models/mistral-5-nano) | Mistral | **33.8%** | 291 tok/s · 编程 34% · $0.105/$0.3 per 1M · 1M 上下文 |
+| **#31** | ↑1 | [Claude Haiku 5.5](https://aimmme.com/models/claude-haiku-5-5) | Anthropic | **32.8%** | 257 tok/s · 编程 34% · $0.1/$0.5 per 1M · 1M 上下文 |
 | **#32** | ↑1 | [GLM-5.3-Flash](https://aimmme.com/models/glm-5-3-flash) | Z.ai | **32.8%** | 62 tok/s · 编程 33% · $0.15/$0.5 per 1M · 1M 上下文 |
-| **#33** | ↑1 | [ERNIE 5.5 Flash Preview](https://aimmme.com/models/ernie-5-5-flash-preview) | Baidu | **30.3%** | 197 tok/s · 编程 30% · $0.28/$1.13 per 1M · 1.0M 上下文 |
+| **#33** | ↑1 | [ERNIE 5.5 Flash Preview](https://aimmme.com/models/ernie-5-5-flash-preview) | Baidu | **30.3%** | 196 tok/s · 编程 30% · $0.28/$1.13 per 1M · 1.0M 上下文 |
 | **#34** | ↑1 | [Nanbeige4.3-33B](https://artificialanalysis.ai/models/nanbeige4-3-33b) | Nanbeige | **29.8%** | 编程 29% · 524k 上下文 |
 | **#35** | ↑1 | [Nex N3-Flash-Preview](https://artificialanalysis.ai/models/nex-n3-flash-preview) | Shanghai Innovation Institute | **29.3%** | 编程 29% · 1.0M 上下文 |
-| **#36** | ↑1 | [Quasar 1.2 358B](https://artificialanalysis.ai/models/quasar-1-2-358b) | Multiverse Computing | **28.8%** | 158 tok/s · 编程 28% · $0.11/$0.33 per 1M · 1M 上下文 |
+| **#36** | ↑1 | [Quasar 1.2 358B](https://artificialanalysis.ai/models/quasar-1-2-358b) | Multiverse Computing | **28.8%** | 159 tok/s · 编程 28% · $0.11/$0.33 per 1M · 1M 上下文 |
 | **#37** | ↑1 | [Ling-3.2-air](https://artificialanalysis.ai/models/ling-3-2-air) | InclusionAI | **26.8%** | 编程 27% · 1.0M 上下文 |
 | **#38** | ↑1 | [Grok 4.7](https://aimmme.com/models/grok-4-7) | SpaceXAI | **25.8%** | 67 tok/s · 编程 25% · $2/$6 per 1M · 500k 上下文 |
-| **#39** | ↑1 | [MiniMax-M3.1-Flash](https://artificialanalysis.ai/models/minimax-m3-1-flash) | MiniMax | **25.8%** | 160 tok/s · 编程 26% · $0.15/$0.6 per 1M · 1M 上下文 |
-| **#40** | 🆕 NEW | [Qwen3.8-Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next) | Alibaba | **25.3%** | 88 tok/s · 编程 24% · $0.15/$0.47 per 1M · 256k 上下文 |
+| **#39** | ↑1 | [MiniMax-M3.1-Flash](https://artificialanalysis.ai/models/minimax-m3-1-flash) | MiniMax | **25.8%** | 158 tok/s · 编程 26% · $0.15/$0.6 per 1M · 1M 上下文 |
+| **#40** | 🆕 NEW | [Qwen3.8-Flash-Next](https://artificialanalysis.ai/models/qwen3-8-flash-next) | Alibaba | **25.3%** | 89 tok/s · 编程 24% · $0.15/$0.47 per 1M · 256k 上下文 |
 
 ### 统计口径
 
