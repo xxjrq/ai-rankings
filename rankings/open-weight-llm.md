@@ -3,35 +3,36 @@
 > 开放权重模型综合智能指数排行，私有化部署选型必看
 
 - **所属领域**：大模型与多模态
-- **最新期数**：2026-12-30 TOP21（采集日期：2026-12-30）
+- **最新期数**：2026-12-31 TOP22（采集日期：2026-12-31）
 - **数据来源**：Artificial Analysis (Open Weights)（https://artificialanalysis.ai/leaderboards/models）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/open-weight-llm](https://aimmme.com/rankings/open-weight-llm)
 
-## 最新榜单（2026-12-30）
+## 最新榜单（2026-12-31）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 智能指数 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Kimi | **43.2** | 35 tok/s · 编程 69% · $2/$10 per 1M · 1M 上下文 |
-| **#2** | — | [Ling 3.3 Flash](https://aimmme.com/models/ling-3-3-flash) | InclusionAI | **41.1** | 204 tok/s · 编程 61% · $0.35/$1.4 per 1M · 1.0M 上下文 |
-| **#3** | — | [DeepSeek V4.1 Flash 1214](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **39.6** | 222 tok/s · 编程 56% · $0.3/$1.2 per 1M · 1M 上下文 |
+| **#1** | — | [Kimi K3.1 Pro](https://aimmme.com/models/kimi-k3-1-pro) | Kimi | **43.2** | 36 tok/s · 编程 69% · $2/$10 per 1M · 1M 上下文 |
+| **#2** | — | [Ling 3.3 Flash](https://aimmme.com/models/ling-3-3-flash) | InclusionAI | **41.1** | 200 tok/s · 编程 61% · $0.35/$1.4 per 1M · 1.0M 上下文 |
+| **#3** | — | [DeepSeek V4.1 Flash 1214](https://aimmme.com/models/deepseek-v4-1-flash) | DeepSeek | **39.6** | 224 tok/s · 编程 56% · $0.3/$1.2 per 1M · 1M 上下文 |
 | **#4** | — | [GLM-5.4](https://aimmme.com/models/glm-5-4) | Z.ai | **37.2** | 111 tok/s · 编程 46% · $1.4/$4.4 per 1M · 1M 上下文 |
-| **#5** | — | [Mistral 5 Flash](https://aimmme.com/models/mistral-5-0-flash) | Mistral | **36.7** | 167 tok/s · 编程 44% · $0.21/$0.6 per 1M · 1M 上下文 |
+| **#5** | — | [Mistral 5 Flash](https://aimmme.com/models/mistral-5-0-flash) | Mistral | **36.7** | 179 tok/s · 编程 44% · $0.21/$0.6 per 1M · 1M 上下文 |
 | **#6** | — | [Amazon Ergo](https://aimmme.com/models/amazon-ergo) | Amazon | **35.1** | 328 tok/s · 编程 50% · $1/$3 per 1M · 1M 上下文 |
-| **#7** | — | [Mistral 5 Nano](https://aimmme.com/models/mistral-5-nano) | Mistral | **33.5** | 283 tok/s · 编程 34% · $0.105/$0.3 per 1M · 1M 上下文 |
-| **#8** | — | [Tencent Hy4](https://aimmme.com/models/tencent-hy4) | Tencent | **32.2** | 93 tok/s · 编程 38% · $0.834/$2.501 per 1M · 1.0M 上下文 |
-| **#9** | — | [Muse Glimmer 1.5](https://aimmme.com/models/muse-glimmer-1-5) | Meta | **31.0** | 201 tok/s · 编程 35% · $0.3/$1.2 per 1M · 1.0M 上下文 |
-| **#10** | — | [ERNIE 5.5 Flash Preview](https://aimmme.com/models/ernie-5-5-flash-preview) | Baidu | **28.9** | 204 tok/s · 编程 30% · $0.28/$1.13 per 1M · 1.0M 上下文 |
-| **#11** | — | [Inkling 2 Small](https://artificialanalysis.ai/models/inkling-2-small) | Thinking Machines | **27.9** | 128 tok/s · 编程 14% · $0.3/$1 per 1M · 1.0M 上下文 |
-| **#12** | — | [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | Xiaomi | **27.5** | 224 tok/s · 编程 36% · $0.435/$0.87 per 1M · 1M 上下文 |
-| **#13** | — | [GLM-5.3-Flash](https://aimmme.com/models/glm-5-3-flash) | Z.ai | **25.9** | 61 tok/s · 编程 33% · $0.15/$0.5 per 1M · 1M 上下文 |
-| **#14** | — | [Mistral Large 4](https://artificialanalysis.ai/models/mistral-large-4) | Mistral | **24.4** | 109 tok/s · 编程 25% · $0.7/$2.1 per 1M · 1M 上下文 |
-| **#15** | — | [Qwen4 35B A3B](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | **24.0** | 95 tok/s · 编程 22% · $0.06/$0.36 per 1M · 984k 上下文 |
-| **#16** | — | [Tencent Hy4 Flash](https://artificialanalysis.ai/models/tencent-hy4-flash) | Tencent | **22.3** | 125 tok/s · 编程 17% · $0.07/$0.281 per 1M · 1.0M 上下文 |
-| **#17** | — | [Inkling 2 Mini](https://artificialanalysis.ai/models/inkling-2-mini) | Thinking Machines | **19.0** | 117 tok/s · 编程 6% · $0.15/$0.5 per 1M · 1.0M 上下文 |
-| **#18** | — | [Beam 1.0](https://artificialanalysis.ai/models/reflection-beam) | Reflection | **15.4** | 387 tok/s · 编程 3% · $0.33/$1.1 per 1M · 1.0M 上下文 |
-| **#19** | — | [Nemotron 3.5 Super VL](https://artificialanalysis.ai/models/nemotron-3-5-super-vl) | NVIDIA | **12.5** | 368 tok/s · 编程 0% · $0.15/$0.5 per 1M · 1M 上下文 |
-| **#20** | — | [Command A+](https://artificialanalysis.ai/models/command-a-plus) | Cohere | **5.9** | 161 tok/s · 编程 1% · $0/$0 per 1M · 192k 上下文 |
-| **#21** | — | [North Mini Code](https://artificialanalysis.ai/models/north-mini-code) | Cohere | **3.3** | 247 tok/s · 编程 0% · $0/$0 per 1M · 256k 上下文 |
+| **#7** | — | [Mistral 5 Nano](https://aimmme.com/models/mistral-5-nano) | Mistral | **33.5** | 290 tok/s · 编程 34% · $0.105/$0.3 per 1M · 1M 上下文 |
+| **#8** | 🆕 NEW | [Xing4.1-flash](https://aimmme.com/models/xing4-1-flash) | China Telecom AI | **32.6** | 编程 50% · 1M 上下文 |
+| **#9** | ↓1 | [Tencent Hy4](https://aimmme.com/models/tencent-hy4) | Tencent | **32.2** | 91 tok/s · 编程 38% · $0.834/$2.501 per 1M · 1.0M 上下文 |
+| **#10** | ↓1 | [Muse Glimmer 1.5](https://aimmme.com/models/muse-glimmer-1-5) | Meta | **31.0** | 202 tok/s · 编程 35% · $0.3/$1.2 per 1M · 1.0M 上下文 |
+| **#11** | ↓1 | [ERNIE 5.5 Flash Preview](https://aimmme.com/models/ernie-5-5-flash-preview) | Baidu | **28.9** | 216 tok/s · 编程 30% · $0.28/$1.13 per 1M · 1.0M 上下文 |
+| **#12** | ↓1 | [Inkling 2 Small](https://artificialanalysis.ai/models/inkling-2-small) | Thinking Machines | **27.9** | 126 tok/s · 编程 14% · $0.3/$1 per 1M · 1.0M 上下文 |
+| **#13** | ↓1 | [MiMo-V2.6-Pro](https://artificialanalysis.ai/models/mimo-v2-6-pro) | Xiaomi | **27.5** | 209 tok/s · 编程 36% · $0.435/$0.87 per 1M · 1M 上下文 |
+| **#14** | ↓1 | [GLM-5.3-Flash](https://aimmme.com/models/glm-5-3-flash) | Z.ai | **25.9** | 61 tok/s · 编程 33% · $0.15/$0.5 per 1M · 1M 上下文 |
+| **#15** | ↓1 | [Mistral Large 4](https://artificialanalysis.ai/models/mistral-large-4) | Mistral | **24.4** | 107 tok/s · 编程 25% · $0.7/$2.1 per 1M · 1M 上下文 |
+| **#16** | ↓1 | [Qwen4 35B A3B](https://artificialanalysis.ai/models/qwen4-35b-a3b) | Alibaba | **24.0** | 95 tok/s · 编程 22% · $0.06/$0.36 per 1M · 984k 上下文 |
+| **#17** | ↓1 | [Tencent Hy4 Flash](https://artificialanalysis.ai/models/tencent-hy4-flash) | Tencent | **22.3** | 126 tok/s · 编程 17% · $0.07/$0.281 per 1M · 1.0M 上下文 |
+| **#18** | ↓1 | [Inkling 2 Mini](https://artificialanalysis.ai/models/inkling-2-mini) | Thinking Machines | **19.0** | 119 tok/s · 编程 6% · $0.15/$0.5 per 1M · 1.0M 上下文 |
+| **#19** | ↓1 | [Beam 1.0](https://artificialanalysis.ai/models/reflection-beam) | Reflection | **15.4** | 388 tok/s · 编程 3% · $0.33/$1.1 per 1M · 1.0M 上下文 |
+| **#20** | ↓1 | [Nemotron 3.5 Super VL](https://artificialanalysis.ai/models/nemotron-3-5-super-vl) | NVIDIA | **12.5** | 368 tok/s · 编程 0% · $0.15/$0.5 per 1M · 1M 上下文 |
+| **#21** | ↓1 | [Command A+](https://artificialanalysis.ai/models/command-a-plus) | Cohere | **5.9** | 173 tok/s · 编程 1% · $0/$0 per 1M · 192k 上下文 |
+| **#22** | ↓1 | [North Mini Code](https://artificialanalysis.ai/models/north-mini-code) | Cohere | **3.3** | 252 tok/s · 编程 0% · $0/$0 per 1M · 256k 上下文 |
 
 ### 统计口径
 
@@ -39,6 +40,7 @@
 
 ## 历史期数归档
 
+- [2026-12-31 TOP22](../archives/open-weight-llm/2026-12-31.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-31)
 - [2026-12-30 TOP21](../archives/open-weight-llm/2026-12-30.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-30)
 - [2026-12-29 TOP21](../archives/open-weight-llm/2026-12-29.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-29)
 - [2026-12-28 TOP22](../archives/open-weight-llm/2026-12-28.md) · [在线交互版](https://aimmme.com/rankings/open-weight-llm/2026-12-28)

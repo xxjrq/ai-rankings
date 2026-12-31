@@ -3,11 +3,11 @@
 > 按各 AI 研发机构旗舰模型综合智能指数聚合排行 TOP25
 
 - **所属领域**：调用量与 AI 公司
-- **最新期数**：2026-12-29 机构汇总（采集日期：2026-12-29）
+- **最新期数**：2026-12-31 机构汇总（采集日期：2026-12-31）
 - **数据来源**：Artificial Analysis 机构聚合（https://artificialanalysis.ai/leaderboards/models）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/ai-companies](https://aimmme.com/rankings/ai-companies)
 
-## 最新榜单（2026-12-29）
+## 最新榜单（2026-12-31）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 旗舰模型智能分 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
@@ -26,14 +26,15 @@
 | **#13** | — | [StepFun](https://artificialanalysis.ai/models/step-5) | Step 5 | **36.5** | 旗舰模型：Step 5｜在榜 1 款（开源 0 款） |
 | **#14** | — | [Amazon](https://artificialanalysis.ai/models/amazon-ergo) | Amazon Ergo | **35.1** | 旗舰模型：Amazon Ergo｜在榜 1 款（开源 1 款） |
 | **#15** | — | [SpaceXAI](https://artificialanalysis.ai/models/grok-4-7) | Grok 4.7 (xhigh) | **34.4** | 旗舰模型：Grok 4.7 (xhigh)｜在榜 3 款（开源 0 款） |
-| **#16** | — | [Tencent](https://artificialanalysis.ai/models/tencent-hy4) | Tencent Hy4 | **32.2** | 旗舰模型：Tencent Hy4｜在榜 2 款（开源 2 款） |
-| **#17** | — | [Baidu](https://artificialanalysis.ai/models/ernie-5-5-flash) | ERNIE 5.5 Flash Preview | **28.9** | 旗舰模型：ERNIE 5.5 Flash Preview｜在榜 1 款（开源 1 款） |
-| **#18** | — | [Thinking Machines](https://artificialanalysis.ai/models/inkling-2-small) | Inkling 2 Small | **27.9** | 旗舰模型：Inkling 2 Small｜在榜 2 款（开源 2 款） |
-| **#19** | — | [Xiaomi](https://artificialanalysis.ai/models/mimo-v2-6-pro) | MiMo-V2.6-Pro | **27.5** | 旗舰模型：MiMo-V2.6-Pro｜在榜 1 款（开源 1 款） |
-| **#20** | — | [Upstage](https://artificialanalysis.ai/models/solar-mini-4-5) | Solar Mini 4.5 | **22.8** | 旗舰模型：Solar Mini 4.5｜在榜 1 款（开源 0 款） |
-| **#21** | — | [Reflection](https://artificialanalysis.ai/models/reflection-beam) | Beam 1.0 | **15.4** | 旗舰模型：Beam 1.0｜在榜 1 款（开源 1 款） |
-| **#22** | — | [NVIDIA](https://artificialanalysis.ai/models/nemotron-3-5-super-vl) | Nemotron 3.5 Super VL | **12.5** | 旗舰模型：Nemotron 3.5 Super VL｜在榜 1 款（开源 1 款） |
-| **#23** | — | [Cohere](https://artificialanalysis.ai/models/command-a-plus) | Command A+ | **5.9** | 旗舰模型：Command A+｜在榜 2 款（开源 2 款） |
+| **#16** | 🆕 NEW | [China Telecom AI](https://artificialanalysis.ai/models/xing4-1-flash) | Xing4.1-flash | **32.6** | 旗舰模型：Xing4.1-flash｜在榜 1 款（开源 1 款） |
+| **#17** | ↓1 | [Tencent](https://artificialanalysis.ai/models/tencent-hy4) | Tencent Hy4 | **32.2** | 旗舰模型：Tencent Hy4｜在榜 2 款（开源 2 款） |
+| **#18** | ↓1 | [Baidu](https://artificialanalysis.ai/models/ernie-5-5-flash) | ERNIE 5.5 Flash Preview | **28.9** | 旗舰模型：ERNIE 5.5 Flash Preview｜在榜 1 款（开源 1 款） |
+| **#19** | ↓1 | [Thinking Machines](https://artificialanalysis.ai/models/inkling-2-small) | Inkling 2 Small | **27.9** | 旗舰模型：Inkling 2 Small｜在榜 2 款（开源 2 款） |
+| **#20** | ↓1 | [Xiaomi](https://artificialanalysis.ai/models/mimo-v2-6-pro) | MiMo-V2.6-Pro | **27.5** | 旗舰模型：MiMo-V2.6-Pro｜在榜 1 款（开源 1 款） |
+| **#21** | ↓1 | [Upstage](https://artificialanalysis.ai/models/solar-mini-4-5) | Solar Mini 4.5 | **22.8** | 旗舰模型：Solar Mini 4.5｜在榜 1 款（开源 0 款） |
+| **#22** | ↓1 | [Reflection](https://artificialanalysis.ai/models/reflection-beam) | Beam 1.0 | **15.4** | 旗舰模型：Beam 1.0｜在榜 1 款（开源 1 款） |
+| **#23** | ↓1 | [NVIDIA](https://artificialanalysis.ai/models/nemotron-3-5-super-vl) | Nemotron 3.5 Super VL | **12.5** | 旗舰模型：Nemotron 3.5 Super VL｜在榜 1 款（开源 1 款） |
+| **#24** | ↓1 | [Cohere](https://artificialanalysis.ai/models/command-a-plus) | Command A+ | **5.9** | 旗舰模型：Command A+｜在榜 2 款（开源 2 款） |
 
 ### 统计口径
 
@@ -41,6 +42,7 @@
 
 ## 历史期数归档
 
+- [2026-12-31 机构汇总](../archives/ai-companies/2026-12-31.md) · [在线交互版](https://aimmme.com/rankings/ai-companies/2026-12-31)
 - [2026-12-29 机构汇总](../archives/ai-companies/2026-12-29.md) · [在线交互版](https://aimmme.com/rankings/ai-companies/2026-12-29)
 - [2026-12-26 机构汇总](../archives/ai-companies/2026-12-26.md) · [在线交互版](https://aimmme.com/rankings/ai-companies/2026-12-26)
 - [2026-12-25 机构汇总](../archives/ai-companies/2026-12-25.md) · [在线交互版](https://aimmme.com/rankings/ai-companies/2026-12-25)

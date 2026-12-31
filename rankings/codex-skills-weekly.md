@@ -3,24 +3,24 @@
 > skills.sh 生态开发者每周真实安装量 TOP10，附一键安装命令
 
 - **所属领域**：编程与 Agent 生态
-- **最新期数**：2026-12-30 周榜（采集日期：2026-12-30）
+- **最新期数**：2026-12-31 周榜（采集日期：2026-12-31）
 - **数据来源**：skills.sh（https://skills.sh/）
 - **在线交互版（支持筛选 / 双项对比 / 历史升降 / 一键复制命令）**：[https://aimmme.com/rankings/codex-skills-weekly](https://aimmme.com/rankings/codex-skills-weekly)
 
-## 最新榜单（2026-12-30）
+## 最新榜单（2026-12-31）
 
 | 排名 | 升降 | 名称 / 项目 | 机构 / 来源 | 周安装量 | 说明 |
 | :---: | --- | --- | --- | --- | --- |
-| **#1** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **105,512** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,281,082 次。 |
-| **#2** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **68,024** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,067,311 次。 |
-| **#3** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **66,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,089,344 次。 |
-| **#4** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **65,466** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,960,913 次。 |
-| **#5** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **64,049** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,821,897 次。 |
-| **#6** | — | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **60,391** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 572,145 次。 |
-| **#7** | — | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **60,116** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 577,881 次。 |
-| **#8** | — | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **48,756** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,197,572 次。 |
-| **#9** | — | [remotion-render](https://aimmme.com/project/skill-remotion-render) | remotion-dev/skills | **45,524** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 692,815 次。 |
-| **#10** | — | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **45,436** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 688,888 次。 |
+| **#1** | — | [agent-browser](https://aimmme.com/project/skill-agent-browser) | vercel-labs/agent-browser | **105,512** | 来自 vercel-labs/agent-browser 的 Agent Skill，累计安装 2,285,867 次。 |
+| **#2** | — | [hyperframes](https://aimmme.com/project/skill-hyperframes) | heygen-com/hyperframes | **68,024** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,080,661 次。 |
+| **#3** | — | [hyperframes-cli](https://aimmme.com/project/skill-hyperframes-cli) | heygen-com/hyperframes | **66,602** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 2,101,761 次。 |
+| **#4** | — | [media-use](https://aimmme.com/project/skill-media-use) | heygen-com/hyperframes | **65,466** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,973,582 次。 |
+| **#5** | — | [hyperframes-registry](https://aimmme.com/project/skill-hyperframes-registry) | heygen-com/hyperframes | **64,049** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 1,834,032 次。 |
+| **#6** | — | [style-sampling](https://aimmme.com/project/skill-style-sampling) | heygen-com/hyperframes | **60,391** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 583,582 次。 |
+| **#7** | — | [reverse-any-video](https://aimmme.com/project/skill-reverse-any-video) | heygen-com/hyperframes | **60,116** | 来自 heygen-com/hyperframes 的 Agent Skill，累计安装 589,280 次。 |
+| **#8** | — | [remotion-best-practices](https://aimmme.com/project/skill-remotion-best-practices) | remotion-dev/skills | **48,756** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 1,205,639 次。 |
+| **#9** | — | [remotion-render](https://aimmme.com/project/skill-remotion-render) | remotion-dev/skills | **45,524** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 700,316 次。 |
+| **#10** | — | [remotion-captions](https://aimmme.com/project/skill-remotion-captions) | remotion-dev/skills | **45,436** | 来自 remotion-dev/skills 的 Agent Skill，累计安装 696,400 次。 |
 
 ### 统计口径
 
@@ -28,6 +28,7 @@
 
 ## 历史期数归档
 
+- [2026-12-31 周榜](../archives/codex-skills-weekly/2026-12-31.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-31)
 - [2026-12-30 周榜](../archives/codex-skills-weekly/2026-12-30.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-30)
 - [2026-12-29 周榜](../archives/codex-skills-weekly/2026-12-29.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-29)
 - [2026-12-28 周榜](../archives/codex-skills-weekly/2026-12-28.md) · [在线交互版](https://aimmme.com/rankings/codex-skills-weekly/2026-12-28)
