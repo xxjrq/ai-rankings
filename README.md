@@ -5,9 +5,12 @@
 持续追踪 **GitHub 本周热门开源、Codex/Agent Skills 安装榜、全球综合大模型、国产大模型、AI 视频/图像大模型、编程 Agent 模型、OpenRouter API 调用量与全球 AI 公司实力榜**。
 
 - **GitHub Pages 交互榜单镜像站（免登录直开、含全部 22 榜 TOP 10 与真实 Logo）**：[https://xxjrq.github.io/ai-rankings/](https://xxjrq.github.io/ai-rankings/)
-- **AIme 官方主站交互中心（完整深度归档 + AI 图像/视频创作工作台）**：[https://aimmme.com/rankings](https://aimmme.com/rankings)
-- **2026 官方免费大模型 API 额度 & OpenRouter :free 实时雷达（免绑卡 · 国内直连）**：[https://aimmme.com/free-tokens](https://aimmme.com/free-tokens) ｜ [English Free LLM APIs](https://aimmme.com/en/free-llm-api)
-- **零上传本地 AI 开发工具箱（显存 VRAM 计算器 / Claude Code 配置生成器 / Token 月费模拟器）**：[https://aimmme.com/tools/vram-calculator](https://aimmme.com/tools/vram-calculator) ｜ [https://aimmme.com/tools/claude-code-config](https://aimmme.com/tools/claude-code-config)
+- **AIme 官方主站交互中心（2027 实时榜单 + AI 图像/视频创作工作台）**：[https://aimmme.com/rankings](https://aimmme.com/rankings) ｜ [Global 2027 LLM Leaderboards](https://aimmme.com/en/rankings)
+- **2027 官方免费大模型 API 额度 & OpenRouter :free 实时雷达（免绑卡 · 国内直连）**：[https://aimmme.com/free-tokens](https://aimmme.com/free-tokens) ｜ [Best Free LLM APIs 2027 (EN)](https://aimmme.com/en/free-llm-api)
+- **零上传本地 AI 开发工具箱（2027 API 价格计算器 / 显存 VRAM / Claude Code 配置）**：[LLM API Pricing Calculator](https://aimmme.com/en/tools/llm-api-pricing-calculator) ｜ [VRAM Calculator](https://aimmme.com/tools/vram-calculator) ｜ [Claude Code Config](https://aimmme.com/tools/claude-code-config)
+- **多语言免费 AI PPT 大纲 & SFW 生图 Prompt/JSON 工具（零登录）**：
+  - AI PPT Generator: [EN](https://aimmme.com/en/tools/ai-ppt-generator) ｜ [PT-BR (Criar Slides com IA)](https://aimmme.com/pt/tools/ai-ppt-generator)
+  - AI Image Prompt & API JSON Builder: [EN](https://aimmme.com/en/tools/ai-image-generator) ｜ [日本語](https://aimmme.com/ja/tools/ai-image-generator) ｜ [PT-BR](https://aimmme.com/pt/tools/ai-image-generator) ｜ [ES](https://aimmme.com/es/tools/ai-image-generator)
 - **上榜开源项目与 Skills 库**：[https://aimmme.com/projects](https://aimmme.com/projects)（本仓库完整索引：[OPEN_SOURCE_INDEX.md](OPEN_SOURCE_INDEX.md)）
 - **视频同源**：抖音「天丁」AI 榜单内容核验数据源
 
